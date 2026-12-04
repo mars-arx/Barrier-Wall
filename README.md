@@ -14,6 +14,10 @@
 
 Rather than a traditional perimeter-defense "fortress" (hard outer wall, implicitly trusted interior), Barrier Wall enforces containment through continuous, layered, asymmetric, overlapping, strictly unidirectional, and read-only boundaries.
 
+### Barrier-Maze
+
+A configuration of Barrier Walls with either an accepted or no accepted means of traversal.
+
 ### Governing Constitutional Invariants
 
 - **`basic stance root able === disabled`** — Zero ambient root or administrative authority inside operational cells.
