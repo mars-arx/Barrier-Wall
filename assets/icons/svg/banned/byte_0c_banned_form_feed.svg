@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 32" width="24" height="32" role="img" aria-label="BANNED_FORM_FEED 0x0C">
+  <title>BANNED_FORM_FEED (0x0C — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <rect x="7" y="4.5" width="10" height="3.5" fill="none" stroke="#991B1B" stroke-width="1.3"/><rect x="7" y="11" width="10" height="3.5" fill="none" stroke="#991B1B" stroke-width="1.3"/><line x1="5" y1="9.5" x2="19" y2="9.5" stroke="#991B1B" stroke-width="1.2" stroke-dasharray="2,1.5"/>
+  <polyline points="5.84,20.04 10.46,20.04 10.46,26.76 5.84,26.76 5.84,20.04" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.34 10.04,20.46" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,21.09 17.29,20.04 14.77,20.04 13.71,21.09 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

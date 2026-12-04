@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 32" width="24" height="32" role="img" aria-label="UNASSIGNED_REJECT_97 0x97">
+  <title>UNASSIGNED_REJECT_97 (0x97 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,23.61 6.89,23.61 5.84,22.56 5.84,21.09 6.89,20.04 9.41,20.04 10.46,21.09 10.46,25.50 9.41,26.76 6.68,26.76 5.84,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 15.39,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

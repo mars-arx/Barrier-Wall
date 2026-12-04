@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 32" width="24" height="32" role="img" aria-label="UNASSIGNED_REJECT_84 0x84">
+  <title>UNASSIGNED_REJECT_84 (0x84 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.89,23.40 5.84,22.35 5.84,20.88 6.89,20.04 9.41,20.04 10.46,20.88 10.46,22.35 9.41,23.40 6.89,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.89,23.40 5.84,24.45 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71 10.46,24.45 9.41,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.50,26.76 17.50,20.04 13.71,24.45 18.55,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

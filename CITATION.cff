@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you reference the Barrier Wall architecture, formal model, or reference implementation, please cite this public disclosure."
+title: "Barrier Wall: High-Assurance One-Way Containment Architecture, Formal Layer 2 Model, and Simulation-First Reference Implementation"
+type: software
+version: "0.1.0-disclosure"
+date-released: "2026-12-04"
+authors:
+  - name: "Barrier Wall Architecture Contributors (Anonymous Public Disclosure)"
+keywords:
+  - cross-domain-security
+  - data-diode
+  - formal-verification
+  - tla-plus
+  - deterministic-simulation-testing
+  - air-gapped-systems
+  - langsec
+  - defensive-publication
+repository-code: "https://github.com/mars-arx/Barrier-Wall"

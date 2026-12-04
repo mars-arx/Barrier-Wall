@@ -1,0 +1,1752 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="badge_hardwall_red" viewBox="0 0 24 24"><polygon points="7,3 17,3 21,7 21,17 17,21 7,21 3,17 3,7" fill="#DC2626" stroke="#7F1D1D" stroke-width="1.5"/><line x1="8" y1="12" x2="16" y2="12" stroke="#FFFFFF" stroke-width="2.6"/></symbol>
+  <symbol id="badge_softwall_yellow" viewBox="0 0 24 24"><polygon points="12,3 21,19 3,19" fill="#F59E0B" stroke="#92400E" stroke-width="1.5"/><rect x="11" y="8" width="2" height="5.5" fill="#FFFFFF"/><rect x="11" y="15" width="2" height="2" fill="#FFFFFF"/></symbol>
+  <symbol id="badge_verified_green" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="#16A34A" stroke="#14532D" stroke-width="1.5"/><polyline points="7.5,12 10.8,15.3 16.8,8.8" fill="none" stroke="#FFFFFF" stroke-width="2.4"/></symbol>
+  <symbol id="badge_entity_blue" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="3" fill="#2563EB" stroke="#1E3A8A" stroke-width="1.5"/><rect x="8" y="8" width="8" height="8" fill="none" stroke="#FFFFFF" stroke-width="2"/></symbol>
+  <symbol id="badge_invariant_purple" viewBox="0 0 24 24"><polygon points="12,2.5 21.5,12 12,21.5 2.5,12" fill="#7C3AED" stroke="#4C1D95" stroke-width="1.5"/><circle cx="12" cy="12" r="3" fill="#FFFFFF"/></symbol>
+  <symbol id="badge_recovery_system" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" fill="#4C1D95" stroke="#2E1065" stroke-width="1.5"/><path d="M12,6.5 A5.5,5.5 0 1,1 7.2,14.8" fill="none" stroke="#FFFFFF" stroke-width="2"/><polyline points="9,6 12.5,6.5 11.5,10" fill="none" stroke="#FFFFFF" stroke-width="1.8"/></symbol>
+  <symbol id="byte_00" viewBox="0 0 24 32">
+    <title>BANNED_NULL_ZERO (0x00 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <circle cx="12" cy="9.5" r="4.5" fill="none" stroke="#991B1B" stroke-width="1.6"/><line x1="8" y1="13.5" x2="16" y2="5.5" stroke="#991B1B" stroke-width="1.6"/>
+  <polyline points="5.84,20.04 10.46,20.04 10.46,26.76 5.84,26.76 5.84,20.04" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.34 10.04,20.46" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 18.34,26.76 13.71,26.76 13.71,20.04" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.13,26.34 17.91,20.46" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_01" viewBox="0 0 24 32">
+    <title>BANNED_START_HEADING (0x01 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <line x1="6" y1="4.5" x2="18" y2="4.5" stroke="#991B1B" stroke-width="1.6"/><polyline points="8,11.5 12,6.5 16,11.5" fill="none" stroke="#991B1B" stroke-width="1.6"/><line x1="12" y1="6.5" x2="12" y2="14.5" stroke="#991B1B" stroke-width="1.6"/>
+  <polyline points="5.84,20.04 10.46,20.04 10.46,26.76 5.84,26.76 5.84,20.04" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.34 10.04,20.46" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.55,21.51 16.23,20.04 16.23,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.13,26.76 18.34,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_02" viewBox="0 0 24 32">
+    <title>BANNED_START_TEXT (0x02 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <line x1="6" y1="4.5" x2="6" y2="14.5" stroke="#991B1B" stroke-width="1.6"/><polyline points="11,5.5 16,9.5 11,13.5" fill="none" stroke="#991B1B" stroke-width="1.6"/><line x1="6" y1="9.5" x2="16" y2="9.5" stroke="#991B1B" stroke-width="1.6"/>
+  <polyline points="5.84,20.04 10.46,20.04 10.46,26.76 5.84,26.76 5.84,20.04" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.34 10.04,20.46" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,21.30 14.77,20.04 17.50,20.04 18.34,21.30 18.34,22.56 13.71,26.76 18.55,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_03" viewBox="0 0 24 32">
+    <title>BANNED_END_TEXT (0x03 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <line x1="18" y1="4.5" x2="18" y2="14.5" stroke="#991B1B" stroke-width="1.6"/><polyline points="13,5.5 8,9.5 13,13.5" fill="none" stroke="#991B1B" stroke-width="1.6"/><line x1="8" y1="9.5" x2="18" y2="9.5" stroke="#991B1B" stroke-width="1.6"/>
+  <polyline points="5.84,20.04 10.46,20.04 10.46,26.76 5.84,26.76 5.84,20.04" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.34 10.04,20.46" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.67 14.77,20.04 17.50,20.04 18.34,21.30 18.34,22.56 17.07,23.40 15.19,23.40" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.07,23.40 18.34,24.24 18.34,25.71 17.50,26.76 14.77,26.76 13.71,25.92" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_04" viewBox="0 0 24 32">
+    <title>BANNED_END_TRANSMIT (0x04 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <polygon points="12,4.5 17,9.5 12,14.5 7,9.5" fill="none" stroke="#991B1B" stroke-width="1.6"/><rect x="10.8" y="8.3" width="2.4" height="2.4" fill="#991B1B"/>
+  <polyline points="5.84,20.04 10.46,20.04 10.46,26.76 5.84,26.76 5.84,20.04" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.34 10.04,20.46" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.50,26.76 17.50,20.04 13.71,24.45 18.55,24.45" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_05" viewBox="0 0 24 32">
+    <title>BANNED_ENQUIRY_PING (0x05 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <path d="M9,7.5 C9,5 15,5 15,7.5 C15,9.5 12,9.5 12,11.5" fill="none" stroke="#991B1B" stroke-width="1.6"/><rect x="11.1" y="13" width="1.8" height="1.8" fill="#991B1B"/>
+  <polyline points="5.84,20.04 10.46,20.04 10.46,26.76 5.84,26.76 5.84,20.04" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.34 10.04,20.46" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,23.19 17.29,23.19 18.34,24.24 18.34,25.71 17.29,26.76 14.55,26.76 13.71,25.92" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_06" viewBox="0 0 24 32">
+    <title>BANNED_ACKNOWLEDGE_BACK (0x06 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <polyline points="7,9.5 10.5,13 16.5,6" fill="none" stroke="#991B1B" stroke-width="1.6"/><line x1="7" y1="5.5" x2="17" y2="13.5" stroke="#991B1B" stroke-width="1.4"/>
+  <polyline points="5.84,20.04 10.46,20.04 10.46,26.76 5.84,26.76 5.84,20.04" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.34 10.04,20.46" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.91,20.67 16.86,20.04 14.77,20.04 13.71,21.30 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71 18.34,24.24 17.29,23.19 13.71,23.19" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_07" viewBox="0 0 24 32">
+    <title>BANNED_AUDIBLE_BELL (0x07 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <path d="M8,12.5 L16,12.5 L15,7.5 C15,5.5 9,5.5 9,7.5 Z" fill="none" stroke="#991B1B" stroke-width="1.5"/><rect x="11" y="13.5" width="2" height="1.5" fill="#991B1B"/>
+  <polyline points="5.84,20.04 10.46,20.04 10.46,26.76 5.84,26.76 5.84,20.04" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.34 10.04,20.46" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 15.39,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_08" viewBox="0 0 24 32">
+    <title>BANNED_BACKSPACE_STEP (0x08 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <polyline points="11,5.5 6,9.5 11,13.5" fill="none" stroke="#991B1B" stroke-width="1.6"/><line x1="6" y1="9.5" x2="18" y2="9.5" stroke="#991B1B" stroke-width="1.6"/>
+  <polyline points="5.84,20.04 10.46,20.04 10.46,26.76 5.84,26.76 5.84,20.04" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.34 10.04,20.46" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.77,23.40 13.71,22.35 13.71,20.88 14.77,20.04 17.29,20.04 18.34,20.88 18.34,22.35 17.29,23.40 14.77,23.40" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.77,23.40 13.71,24.45 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71 18.34,24.45 17.29,23.40" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_09" viewBox="0 0 24 32">
+    <title>BANNED_HORIZONTAL_TAB (0x09 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <polyline points="11,5.5 15,9.5 11,13.5" fill="none" stroke="#991B1B" stroke-width="1.6"/><line x1="6" y1="9.5" x2="15" y2="9.5" stroke="#991B1B" stroke-width="1.6"/><line x1="17.5" y1="5" x2="17.5" y2="14" stroke="#991B1B" stroke-width="1.8"/>
+  <polyline points="5.84,20.04 10.46,20.04 10.46,26.76 5.84,26.76 5.84,20.04" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.34 10.04,20.46" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,23.61 14.77,23.61 13.71,22.56 13.71,21.09 14.77,20.04 17.29,20.04 18.34,21.09 18.34,25.50 17.29,26.76 14.55,26.76 13.71,26.13" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_0a" viewBox="0 0 24 32">
+    <title>BANNED_LINE_FEED (0x0A — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <line x1="12" y1="4.5" x2="12" y2="13.5" stroke="#991B1B" stroke-width="1.6"/><polyline points="8,10 12,14 16,10" fill="none" stroke="#991B1B" stroke-width="1.6"/>
+  <polyline points="5.84,20.04 10.46,20.04 10.46,26.76 5.84,26.76 5.84,20.04" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.34 10.04,20.46" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,26.76 16.02,20.04 18.34,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.55,24.45 17.50,24.45" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_0b" viewBox="0 0 24 32">
+    <title>BANNED_VERTICAL_TAB (0x0B — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <line x1="12" y1="4.5" x2="12" y2="11.5" stroke="#991B1B" stroke-width="1.6"/><polyline points="8.5,8.5 12,12 15.5,8.5" fill="none" stroke="#991B1B" stroke-width="1.6"/><line x1="7" y1="14" x2="17" y2="14" stroke="#991B1B" stroke-width="1.8"/>
+  <polyline points="5.84,20.04 10.46,20.04 10.46,26.76 5.84,26.76 5.84,20.04" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.34 10.04,20.46" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,26.76 13.93,20.04 17.07,20.04 18.12,21.09 18.12,22.35 17.07,23.29 13.93,23.29" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.07,23.29 18.34,24.24 18.34,25.71 17.07,26.76 13.93,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_0c" viewBox="0 0 24 32">
+    <title>BANNED_FORM_FEED (0x0C — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <rect x="7" y="4.5" width="10" height="3.5" fill="none" stroke="#991B1B" stroke-width="1.3"/><rect x="7" y="11" width="10" height="3.5" fill="none" stroke="#991B1B" stroke-width="1.3"/><line x1="5" y1="9.5" x2="19" y2="9.5" stroke="#991B1B" stroke-width="1.2" stroke-dasharray="2,1.5"/>
+  <polyline points="5.84,20.04 10.46,20.04 10.46,26.76 5.84,26.76 5.84,20.04" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.34 10.04,20.46" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,21.09 17.29,20.04 14.77,20.04 13.71,21.09 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_0d" viewBox="0 0 24 32">
+    <title>BANNED_CARRIAGE_RETURN (0x0D — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <polyline points="17,5 17,10.5 7,10.5" fill="none" stroke="#991B1B" stroke-width="1.6"/><polyline points="10.5,7.5 7,10.5 10.5,13.5" fill="none" stroke="#991B1B" stroke-width="1.6"/>
+  <polyline points="5.84,20.04 10.46,20.04 10.46,26.76 5.84,26.76 5.84,20.04" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.34 10.04,20.46" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,26.76 13.93,20.04 16.66,20.04 18.34,21.51 18.34,25.29 16.66,26.76 13.93,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_0e" viewBox="0 0 24 32">
+    <title>BANNED_SHIFT_OUT (0x0E — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <polygon points="12,4.5 17,13.5 7,13.5" fill="none" stroke="#991B1B" stroke-width="1.6"/>
+  <polyline points="5.84,20.04 10.46,20.04 10.46,26.76 5.84,26.76 5.84,20.04" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.34 10.04,20.46" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76 18.34,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_0f" viewBox="0 0 24 32">
+    <title>BANNED_SHIFT_IN (0x0F — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <polygon points="7,5.5 17,5.5 12,14.5" fill="none" stroke="#991B1B" stroke-width="1.6"/>
+  <polyline points="5.84,20.04 10.46,20.04 10.46,26.76 5.84,26.76 5.84,20.04" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.34 10.04,20.46" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_10" viewBox="0 0 24 32">
+    <title>BANNED_DATA_LINK_ESCAPE (0x10 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <line x1="6" y1="13.5" x2="12" y2="5.5" stroke="#991B1B" stroke-width="1.6"/><line x1="12" y1="13.5" x2="18" y2="5.5" stroke="#991B1B" stroke-width="1.6"/>
+  <polyline points="6.68,21.51 8.36,20.04 8.36,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.76 10.46,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 18.34,26.76 13.71,26.76 13.71,20.04" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.13,26.34 17.91,20.46" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_11" viewBox="0 0 24 32">
+    <title>BANNED_DEVICE_CTRL_ONE (0x11 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <rect x="6" y="5.5" width="12" height="8" fill="none" stroke="#991B1B" stroke-width="1.4"/><circle cx="12" cy="9.5" r="1.5" fill="#991B1B"/>
+  <polyline points="6.68,21.51 8.36,20.04 8.36,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.76 10.46,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.55,21.51 16.23,20.04 16.23,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.13,26.76 18.34,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_12" viewBox="0 0 24 32">
+    <title>BANNED_DEVICE_CTRL_TWO (0x12 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <rect x="6" y="5.5" width="12" height="8" fill="none" stroke="#991B1B" stroke-width="1.4"/><circle cx="9.5" cy="9.5" r="1.4" fill="#991B1B"/><circle cx="14.5" cy="9.5" r="1.4" fill="#991B1B"/>
+  <polyline points="6.68,21.51 8.36,20.04 8.36,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.76 10.46,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,21.30 14.77,20.04 17.50,20.04 18.34,21.30 18.34,22.56 13.71,26.76 18.55,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_13" viewBox="0 0 24 32">
+    <title>BANNED_DEVICE_CTRL_THREE (0x13 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <rect x="6" y="5.5" width="12" height="8" fill="none" stroke="#991B1B" stroke-width="1.4"/><circle cx="8.5" cy="9.5" r="1.2" fill="#991B1B"/><circle cx="12" cy="9.5" r="1.2" fill="#991B1B"/><circle cx="15.5" cy="9.5" r="1.2" fill="#991B1B"/>
+  <polyline points="6.68,21.51 8.36,20.04 8.36,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.76 10.46,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.67 14.77,20.04 17.50,20.04 18.34,21.30 18.34,22.56 17.07,23.40 15.19,23.40" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.07,23.40 18.34,24.24 18.34,25.71 17.50,26.76 14.77,26.76 13.71,25.92" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_14" viewBox="0 0 24 32">
+    <title>BANNED_DEVICE_CTRL_FOUR (0x14 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <rect x="6" y="5.5" width="12" height="8" fill="none" stroke="#991B1B" stroke-width="1.4"/><rect x="8" y="7.5" width="2" height="2" fill="#991B1B"/><rect x="14" y="7.5" width="2" height="2" fill="#991B1B"/><rect x="8" y="10.5" width="2" height="2" fill="#991B1B"/><rect x="14" y="10.5" width="2" height="2" fill="#991B1B"/>
+  <polyline points="6.68,21.51 8.36,20.04 8.36,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.76 10.46,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.50,26.76 17.50,20.04 13.71,24.45 18.55,24.45" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_15" viewBox="0 0 24 32">
+    <title>BANNED_NEGATIVE_ACK (0x15 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <line x1="7" y1="5.5" x2="17" y2="13.5" stroke="#991B1B" stroke-width="1.8"/><line x1="17" y1="5.5" x2="7" y2="13.5" stroke="#991B1B" stroke-width="1.8"/><circle cx="12" cy="9.5" r="4.8" fill="none" stroke="#991B1B" stroke-width="1.2"/>
+  <polyline points="6.68,21.51 8.36,20.04 8.36,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.76 10.46,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,23.19 17.29,23.19 18.34,24.24 18.34,25.71 17.29,26.76 14.55,26.76 13.71,25.92" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_16" viewBox="0 0 24 32">
+    <title>BANNED_SYNC_IDLE (0x16 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <polyline points="5,9.5 8.5,6 12,13 15.5,6 19,9.5" fill="none" stroke="#991B1B" stroke-width="1.6"/>
+  <polyline points="6.68,21.51 8.36,20.04 8.36,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.76 10.46,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.91,20.67 16.86,20.04 14.77,20.04 13.71,21.30 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71 18.34,24.24 17.29,23.19 13.71,23.19" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_17" viewBox="0 0 24 32">
+    <title>BANNED_END_TRANS_BLOCK (0x17 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <rect x="6" y="5.5" width="7" height="8" fill="none" stroke="#991B1B" stroke-width="1.5"/><line x1="16.5" y1="4.5" x2="16.5" y2="14.5" stroke="#991B1B" stroke-width="2.0"/>
+  <polyline points="6.68,21.51 8.36,20.04 8.36,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.76 10.46,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 15.39,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_18" viewBox="0 0 24 32">
+    <title>BANNED_CANCEL_SIGNAL (0x18 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <line x1="7" y1="5" x2="17" y2="14" stroke="#991B1B" stroke-width="2.2"/><line x1="17" y1="5" x2="7" y2="14" stroke="#991B1B" stroke-width="2.2"/>
+  <polyline points="6.68,21.51 8.36,20.04 8.36,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.76 10.46,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.77,23.40 13.71,22.35 13.71,20.88 14.77,20.04 17.29,20.04 18.34,20.88 18.34,22.35 17.29,23.40 14.77,23.40" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.77,23.40 13.71,24.45 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71 18.34,24.45 17.29,23.40" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_19" viewBox="0 0 24 32">
+    <title>BANNED_END_MEDIUM (0x19 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <line x1="9.5" y1="4.5" x2="9.5" y2="14.5" stroke="#991B1B" stroke-width="1.8"/><line x1="14.5" y1="4.5" x2="14.5" y2="14.5" stroke="#991B1B" stroke-width="1.8"/>
+  <polyline points="6.68,21.51 8.36,20.04 8.36,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.76 10.46,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,23.61 14.77,23.61 13.71,22.56 13.71,21.09 14.77,20.04 17.29,20.04 18.34,21.09 18.34,25.50 17.29,26.76 14.55,26.76 13.71,26.13" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_1a" viewBox="0 0 24 32">
+    <title>BANNED_SUBSTITUTE_CHAR (0x1A — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <polyline points="6,7.5 17,7.5 14,5" fill="none" stroke="#991B1B" stroke-width="1.5"/><polyline points="18,11.5 7,11.5 10,14" fill="none" stroke="#991B1B" stroke-width="1.5"/>
+  <polyline points="6.68,21.51 8.36,20.04 8.36,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.76 10.46,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,26.76 16.02,20.04 18.34,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.55,24.45 17.50,24.45" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_1b" viewBox="0 0 24 32">
+    <title>BANNED_ESCAPE_INJECT (0x1B — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <polygon points="12,4.5 17,7 16,12.5 12,14.5 8,12.5 7,7" fill="none" stroke="#991B1B" stroke-width="1.5"/><line x1="9" y1="12.5" x2="15" y2="6.5" stroke="#991B1B" stroke-width="1.5"/>
+  <polyline points="6.68,21.51 8.36,20.04 8.36,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.76 10.46,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,26.76 13.93,20.04 17.07,20.04 18.12,21.09 18.12,22.35 17.07,23.29 13.93,23.29" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.07,23.29 18.34,24.24 18.34,25.71 17.07,26.76 13.93,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_1c" viewBox="0 0 24 32">
+    <title>BANNED_FILE_SEPARATOR (0x1C — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <line x1="6" y1="5" x2="18" y2="5" stroke="#991B1B" stroke-width="1.4"/><line x1="6" y1="8" x2="18" y2="8" stroke="#991B1B" stroke-width="1.4"/><line x1="6" y1="11" x2="18" y2="11" stroke="#991B1B" stroke-width="1.4"/><line x1="6" y1="14" x2="18" y2="14" stroke="#991B1B" stroke-width="1.4"/>
+  <polyline points="6.68,21.51 8.36,20.04 8.36,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.76 10.46,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,21.09 17.29,20.04 14.77,20.04 13.71,21.09 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_1d" viewBox="0 0 24 32">
+    <title>BANNED_GROUP_SEPARATOR (0x1D — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <line x1="6" y1="6" x2="18" y2="6" stroke="#991B1B" stroke-width="1.6"/><line x1="6" y1="9.5" x2="18" y2="9.5" stroke="#991B1B" stroke-width="1.6"/><line x1="6" y1="13" x2="18" y2="13" stroke="#991B1B" stroke-width="1.6"/>
+  <polyline points="6.68,21.51 8.36,20.04 8.36,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.76 10.46,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,26.76 13.93,20.04 16.66,20.04 18.34,21.51 18.34,25.29 16.66,26.76 13.93,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_1e" viewBox="0 0 24 32">
+    <title>BANNED_RECORD_SEPARATOR (0x1E — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <line x1="6" y1="7.5" x2="18" y2="7.5" stroke="#991B1B" stroke-width="1.8"/><line x1="6" y1="11.5" x2="18" y2="11.5" stroke="#991B1B" stroke-width="1.8"/>
+  <polyline points="6.68,21.51 8.36,20.04 8.36,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.76 10.46,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76 18.34,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_1f" viewBox="0 0 24 32">
+    <title>BANNED_UNIT_SEPARATOR (0x1F — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <line x1="6" y1="9.5" x2="18" y2="9.5" stroke="#991B1B" stroke-width="2.0"/>
+  <polyline points="6.68,21.51 8.36,20.04 8.36,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.76 10.46,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_20" viewBox="0 0 24 32">
+    <title>INERT_VISIBLE_SPACE (0x20 — Forensic Space Marker)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#F0FDF4" stroke="#15803D" stroke-width="1.4" stroke-dasharray="2,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#86EFAC" stroke-width="1"/>
+  <polyline points="5,9.5 5,13.5 19,13.5 19,9.5" fill="none" stroke="#166534" stroke-width="2"/>
+  <polyline points="5.84,21.30 6.89,20.04 9.62,20.04 10.46,21.30 10.46,22.56 5.84,26.76 10.67,26.76" fill="none" stroke="#166534" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 18.34,26.76 13.71,26.76 13.71,20.04" fill="none" stroke="#166534" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.13,26.34 17.91,20.46" fill="none" stroke="#166534" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_7f" viewBox="0 0 24 32">
+    <title>BANNED_DELETE_CONTROL (0x7F — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <rect x="6.5" y="5" width="11" height="9" fill="none" stroke="#991B1B" stroke-width="1.6"/><line x1="8.5" y1="7" x2="15.5" y2="12" stroke="#991B1B" stroke-width="1.6"/><line x1="15.5" y1="7" x2="8.5" y2="12" stroke="#991B1B" stroke-width="1.6"/>
+  <polyline points="5.84,20.04 10.46,20.04 7.52,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_80" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_80 (0x80 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.89,23.40 5.84,22.35 5.84,20.88 6.89,20.04 9.41,20.04 10.46,20.88 10.46,22.35 9.41,23.40 6.89,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.89,23.40 5.84,24.45 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71 10.46,24.45 9.41,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 18.34,26.76 13.71,26.76 13.71,20.04" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.13,26.34 17.91,20.46" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_81" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_81 (0x81 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.89,23.40 5.84,22.35 5.84,20.88 6.89,20.04 9.41,20.04 10.46,20.88 10.46,22.35 9.41,23.40 6.89,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.89,23.40 5.84,24.45 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71 10.46,24.45 9.41,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.55,21.51 16.23,20.04 16.23,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.13,26.76 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_82" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_82 (0x82 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.89,23.40 5.84,22.35 5.84,20.88 6.89,20.04 9.41,20.04 10.46,20.88 10.46,22.35 9.41,23.40 6.89,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.89,23.40 5.84,24.45 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71 10.46,24.45 9.41,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,21.30 14.77,20.04 17.50,20.04 18.34,21.30 18.34,22.56 13.71,26.76 18.55,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_83" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_83 (0x83 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.89,23.40 5.84,22.35 5.84,20.88 6.89,20.04 9.41,20.04 10.46,20.88 10.46,22.35 9.41,23.40 6.89,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.89,23.40 5.84,24.45 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71 10.46,24.45 9.41,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.67 14.77,20.04 17.50,20.04 18.34,21.30 18.34,22.56 17.07,23.40 15.19,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.07,23.40 18.34,24.24 18.34,25.71 17.50,26.76 14.77,26.76 13.71,25.92" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_84" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_84 (0x84 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.89,23.40 5.84,22.35 5.84,20.88 6.89,20.04 9.41,20.04 10.46,20.88 10.46,22.35 9.41,23.40 6.89,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.89,23.40 5.84,24.45 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71 10.46,24.45 9.41,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.50,26.76 17.50,20.04 13.71,24.45 18.55,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_85" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_85 (0x85 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.89,23.40 5.84,22.35 5.84,20.88 6.89,20.04 9.41,20.04 10.46,20.88 10.46,22.35 9.41,23.40 6.89,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.89,23.40 5.84,24.45 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71 10.46,24.45 9.41,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,23.19 17.29,23.19 18.34,24.24 18.34,25.71 17.29,26.76 14.55,26.76 13.71,25.92" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_86" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_86 (0x86 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.89,23.40 5.84,22.35 5.84,20.88 6.89,20.04 9.41,20.04 10.46,20.88 10.46,22.35 9.41,23.40 6.89,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.89,23.40 5.84,24.45 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71 10.46,24.45 9.41,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.91,20.67 16.86,20.04 14.77,20.04 13.71,21.30 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71 18.34,24.24 17.29,23.19 13.71,23.19" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_87" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_87 (0x87 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.89,23.40 5.84,22.35 5.84,20.88 6.89,20.04 9.41,20.04 10.46,20.88 10.46,22.35 9.41,23.40 6.89,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.89,23.40 5.84,24.45 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71 10.46,24.45 9.41,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 15.39,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_88" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_88 (0x88 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.89,23.40 5.84,22.35 5.84,20.88 6.89,20.04 9.41,20.04 10.46,20.88 10.46,22.35 9.41,23.40 6.89,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.89,23.40 5.84,24.45 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71 10.46,24.45 9.41,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.77,23.40 13.71,22.35 13.71,20.88 14.77,20.04 17.29,20.04 18.34,20.88 18.34,22.35 17.29,23.40 14.77,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.77,23.40 13.71,24.45 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71 18.34,24.45 17.29,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_89" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_89 (0x89 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.89,23.40 5.84,22.35 5.84,20.88 6.89,20.04 9.41,20.04 10.46,20.88 10.46,22.35 9.41,23.40 6.89,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.89,23.40 5.84,24.45 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71 10.46,24.45 9.41,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,23.61 14.77,23.61 13.71,22.56 13.71,21.09 14.77,20.04 17.29,20.04 18.34,21.09 18.34,25.50 17.29,26.76 14.55,26.76 13.71,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_8a" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_8A (0x8A — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.89,23.40 5.84,22.35 5.84,20.88 6.89,20.04 9.41,20.04 10.46,20.88 10.46,22.35 9.41,23.40 6.89,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.89,23.40 5.84,24.45 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71 10.46,24.45 9.41,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,26.76 16.02,20.04 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.55,24.45 17.50,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_8b" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_8B (0x8B — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.89,23.40 5.84,22.35 5.84,20.88 6.89,20.04 9.41,20.04 10.46,20.88 10.46,22.35 9.41,23.40 6.89,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.89,23.40 5.84,24.45 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71 10.46,24.45 9.41,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,26.76 13.93,20.04 17.07,20.04 18.12,21.09 18.12,22.35 17.07,23.29 13.93,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.07,23.29 18.34,24.24 18.34,25.71 17.07,26.76 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_8c" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_8C (0x8C — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.89,23.40 5.84,22.35 5.84,20.88 6.89,20.04 9.41,20.04 10.46,20.88 10.46,22.35 9.41,23.40 6.89,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.89,23.40 5.84,24.45 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71 10.46,24.45 9.41,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,21.09 17.29,20.04 14.77,20.04 13.71,21.09 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_8d" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_8D (0x8D — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.89,23.40 5.84,22.35 5.84,20.88 6.89,20.04 9.41,20.04 10.46,20.88 10.46,22.35 9.41,23.40 6.89,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.89,23.40 5.84,24.45 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71 10.46,24.45 9.41,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,26.76 13.93,20.04 16.66,20.04 18.34,21.51 18.34,25.29 16.66,26.76 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_8e" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_8E (0x8E — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.89,23.40 5.84,22.35 5.84,20.88 6.89,20.04 9.41,20.04 10.46,20.88 10.46,22.35 9.41,23.40 6.89,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.89,23.40 5.84,24.45 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71 10.46,24.45 9.41,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_8f" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_8F (0x8F — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.89,23.40 5.84,22.35 5.84,20.88 6.89,20.04 9.41,20.04 10.46,20.88 10.46,22.35 9.41,23.40 6.89,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.89,23.40 5.84,24.45 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71 10.46,24.45 9.41,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_90" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_90 (0x90 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,23.61 6.89,23.61 5.84,22.56 5.84,21.09 6.89,20.04 9.41,20.04 10.46,21.09 10.46,25.50 9.41,26.76 6.68,26.76 5.84,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 18.34,26.76 13.71,26.76 13.71,20.04" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.13,26.34 17.91,20.46" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_91" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_91 (0x91 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,23.61 6.89,23.61 5.84,22.56 5.84,21.09 6.89,20.04 9.41,20.04 10.46,21.09 10.46,25.50 9.41,26.76 6.68,26.76 5.84,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.55,21.51 16.23,20.04 16.23,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.13,26.76 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_92" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_92 (0x92 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,23.61 6.89,23.61 5.84,22.56 5.84,21.09 6.89,20.04 9.41,20.04 10.46,21.09 10.46,25.50 9.41,26.76 6.68,26.76 5.84,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,21.30 14.77,20.04 17.50,20.04 18.34,21.30 18.34,22.56 13.71,26.76 18.55,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_93" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_93 (0x93 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,23.61 6.89,23.61 5.84,22.56 5.84,21.09 6.89,20.04 9.41,20.04 10.46,21.09 10.46,25.50 9.41,26.76 6.68,26.76 5.84,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.67 14.77,20.04 17.50,20.04 18.34,21.30 18.34,22.56 17.07,23.40 15.19,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.07,23.40 18.34,24.24 18.34,25.71 17.50,26.76 14.77,26.76 13.71,25.92" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_94" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_94 (0x94 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,23.61 6.89,23.61 5.84,22.56 5.84,21.09 6.89,20.04 9.41,20.04 10.46,21.09 10.46,25.50 9.41,26.76 6.68,26.76 5.84,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.50,26.76 17.50,20.04 13.71,24.45 18.55,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_95" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_95 (0x95 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,23.61 6.89,23.61 5.84,22.56 5.84,21.09 6.89,20.04 9.41,20.04 10.46,21.09 10.46,25.50 9.41,26.76 6.68,26.76 5.84,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,23.19 17.29,23.19 18.34,24.24 18.34,25.71 17.29,26.76 14.55,26.76 13.71,25.92" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_96" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_96 (0x96 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,23.61 6.89,23.61 5.84,22.56 5.84,21.09 6.89,20.04 9.41,20.04 10.46,21.09 10.46,25.50 9.41,26.76 6.68,26.76 5.84,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.91,20.67 16.86,20.04 14.77,20.04 13.71,21.30 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71 18.34,24.24 17.29,23.19 13.71,23.19" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_97" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_97 (0x97 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,23.61 6.89,23.61 5.84,22.56 5.84,21.09 6.89,20.04 9.41,20.04 10.46,21.09 10.46,25.50 9.41,26.76 6.68,26.76 5.84,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 15.39,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_98" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_98 (0x98 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,23.61 6.89,23.61 5.84,22.56 5.84,21.09 6.89,20.04 9.41,20.04 10.46,21.09 10.46,25.50 9.41,26.76 6.68,26.76 5.84,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.77,23.40 13.71,22.35 13.71,20.88 14.77,20.04 17.29,20.04 18.34,20.88 18.34,22.35 17.29,23.40 14.77,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.77,23.40 13.71,24.45 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71 18.34,24.45 17.29,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_99" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_99 (0x99 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,23.61 6.89,23.61 5.84,22.56 5.84,21.09 6.89,20.04 9.41,20.04 10.46,21.09 10.46,25.50 9.41,26.76 6.68,26.76 5.84,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,23.61 14.77,23.61 13.71,22.56 13.71,21.09 14.77,20.04 17.29,20.04 18.34,21.09 18.34,25.50 17.29,26.76 14.55,26.76 13.71,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_9a" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_9A (0x9A — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,23.61 6.89,23.61 5.84,22.56 5.84,21.09 6.89,20.04 9.41,20.04 10.46,21.09 10.46,25.50 9.41,26.76 6.68,26.76 5.84,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,26.76 16.02,20.04 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.55,24.45 17.50,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_9b" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_9B (0x9B — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,23.61 6.89,23.61 5.84,22.56 5.84,21.09 6.89,20.04 9.41,20.04 10.46,21.09 10.46,25.50 9.41,26.76 6.68,26.76 5.84,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,26.76 13.93,20.04 17.07,20.04 18.12,21.09 18.12,22.35 17.07,23.29 13.93,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.07,23.29 18.34,24.24 18.34,25.71 17.07,26.76 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_9c" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_9C (0x9C — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,23.61 6.89,23.61 5.84,22.56 5.84,21.09 6.89,20.04 9.41,20.04 10.46,21.09 10.46,25.50 9.41,26.76 6.68,26.76 5.84,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,21.09 17.29,20.04 14.77,20.04 13.71,21.09 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_9d" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_9D (0x9D — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,23.61 6.89,23.61 5.84,22.56 5.84,21.09 6.89,20.04 9.41,20.04 10.46,21.09 10.46,25.50 9.41,26.76 6.68,26.76 5.84,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,26.76 13.93,20.04 16.66,20.04 18.34,21.51 18.34,25.29 16.66,26.76 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_9e" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_9E (0x9E — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,23.61 6.89,23.61 5.84,22.56 5.84,21.09 6.89,20.04 9.41,20.04 10.46,21.09 10.46,25.50 9.41,26.76 6.68,26.76 5.84,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_9f" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_9F (0x9F — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,23.61 6.89,23.61 5.84,22.56 5.84,21.09 6.89,20.04 9.41,20.04 10.46,21.09 10.46,25.50 9.41,26.76 6.68,26.76 5.84,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_a0" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_A0 (0xA0 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="5.84,26.76 8.15,20.04 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.68,24.45 9.62,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 18.34,26.76 13.71,26.76 13.71,20.04" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.13,26.34 17.91,20.46" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_a1" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_A1 (0xA1 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="5.84,26.76 8.15,20.04 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.68,24.45 9.62,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.55,21.51 16.23,20.04 16.23,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.13,26.76 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_a2" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_A2 (0xA2 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="5.84,26.76 8.15,20.04 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.68,24.45 9.62,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,21.30 14.77,20.04 17.50,20.04 18.34,21.30 18.34,22.56 13.71,26.76 18.55,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_a3" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_A3 (0xA3 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="5.84,26.76 8.15,20.04 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.68,24.45 9.62,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.67 14.77,20.04 17.50,20.04 18.34,21.30 18.34,22.56 17.07,23.40 15.19,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.07,23.40 18.34,24.24 18.34,25.71 17.50,26.76 14.77,26.76 13.71,25.92" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_a4" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_A4 (0xA4 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="5.84,26.76 8.15,20.04 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.68,24.45 9.62,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.50,26.76 17.50,20.04 13.71,24.45 18.55,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_a5" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_A5 (0xA5 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="5.84,26.76 8.15,20.04 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.68,24.45 9.62,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,23.19 17.29,23.19 18.34,24.24 18.34,25.71 17.29,26.76 14.55,26.76 13.71,25.92" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_a6" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_A6 (0xA6 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="5.84,26.76 8.15,20.04 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.68,24.45 9.62,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.91,20.67 16.86,20.04 14.77,20.04 13.71,21.30 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71 18.34,24.24 17.29,23.19 13.71,23.19" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_a7" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_A7 (0xA7 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="5.84,26.76 8.15,20.04 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.68,24.45 9.62,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 15.39,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_a8" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_A8 (0xA8 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="5.84,26.76 8.15,20.04 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.68,24.45 9.62,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.77,23.40 13.71,22.35 13.71,20.88 14.77,20.04 17.29,20.04 18.34,20.88 18.34,22.35 17.29,23.40 14.77,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.77,23.40 13.71,24.45 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71 18.34,24.45 17.29,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_a9" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_A9 (0xA9 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="5.84,26.76 8.15,20.04 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.68,24.45 9.62,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,23.61 14.77,23.61 13.71,22.56 13.71,21.09 14.77,20.04 17.29,20.04 18.34,21.09 18.34,25.50 17.29,26.76 14.55,26.76 13.71,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_aa" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_AA (0xAA — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="5.84,26.76 8.15,20.04 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.68,24.45 9.62,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,26.76 16.02,20.04 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.55,24.45 17.50,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_ab" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_AB (0xAB — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="5.84,26.76 8.15,20.04 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.68,24.45 9.62,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,26.76 13.93,20.04 17.07,20.04 18.12,21.09 18.12,22.35 17.07,23.29 13.93,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.07,23.29 18.34,24.24 18.34,25.71 17.07,26.76 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_ac" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_AC (0xAC — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="5.84,26.76 8.15,20.04 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.68,24.45 9.62,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,21.09 17.29,20.04 14.77,20.04 13.71,21.09 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_ad" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_AD (0xAD — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="5.84,26.76 8.15,20.04 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.68,24.45 9.62,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,26.76 13.93,20.04 16.66,20.04 18.34,21.51 18.34,25.29 16.66,26.76 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_ae" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_AE (0xAE — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="5.84,26.76 8.15,20.04 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.68,24.45 9.62,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_af" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_AF (0xAF — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="5.84,26.76 8.15,20.04 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.68,24.45 9.62,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_b0" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_B0 (0xB0 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 9.20,20.04 10.25,21.09 10.25,22.35 9.20,23.29 6.05,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="9.20,23.29 10.46,24.24 10.46,25.71 9.20,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 18.34,26.76 13.71,26.76 13.71,20.04" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.13,26.34 17.91,20.46" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_b1" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_B1 (0xB1 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 9.20,20.04 10.25,21.09 10.25,22.35 9.20,23.29 6.05,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="9.20,23.29 10.46,24.24 10.46,25.71 9.20,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.55,21.51 16.23,20.04 16.23,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.13,26.76 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_b2" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_B2 (0xB2 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 9.20,20.04 10.25,21.09 10.25,22.35 9.20,23.29 6.05,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="9.20,23.29 10.46,24.24 10.46,25.71 9.20,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,21.30 14.77,20.04 17.50,20.04 18.34,21.30 18.34,22.56 13.71,26.76 18.55,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_b3" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_B3 (0xB3 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 9.20,20.04 10.25,21.09 10.25,22.35 9.20,23.29 6.05,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="9.20,23.29 10.46,24.24 10.46,25.71 9.20,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.67 14.77,20.04 17.50,20.04 18.34,21.30 18.34,22.56 17.07,23.40 15.19,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.07,23.40 18.34,24.24 18.34,25.71 17.50,26.76 14.77,26.76 13.71,25.92" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_b4" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_B4 (0xB4 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 9.20,20.04 10.25,21.09 10.25,22.35 9.20,23.29 6.05,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="9.20,23.29 10.46,24.24 10.46,25.71 9.20,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.50,26.76 17.50,20.04 13.71,24.45 18.55,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_b5" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_B5 (0xB5 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 9.20,20.04 10.25,21.09 10.25,22.35 9.20,23.29 6.05,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="9.20,23.29 10.46,24.24 10.46,25.71 9.20,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,23.19 17.29,23.19 18.34,24.24 18.34,25.71 17.29,26.76 14.55,26.76 13.71,25.92" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_b6" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_B6 (0xB6 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 9.20,20.04 10.25,21.09 10.25,22.35 9.20,23.29 6.05,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="9.20,23.29 10.46,24.24 10.46,25.71 9.20,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.91,20.67 16.86,20.04 14.77,20.04 13.71,21.30 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71 18.34,24.24 17.29,23.19 13.71,23.19" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_b7" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_B7 (0xB7 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 9.20,20.04 10.25,21.09 10.25,22.35 9.20,23.29 6.05,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="9.20,23.29 10.46,24.24 10.46,25.71 9.20,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 15.39,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_b8" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_B8 (0xB8 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 9.20,20.04 10.25,21.09 10.25,22.35 9.20,23.29 6.05,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="9.20,23.29 10.46,24.24 10.46,25.71 9.20,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.77,23.40 13.71,22.35 13.71,20.88 14.77,20.04 17.29,20.04 18.34,20.88 18.34,22.35 17.29,23.40 14.77,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.77,23.40 13.71,24.45 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71 18.34,24.45 17.29,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_b9" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_B9 (0xB9 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 9.20,20.04 10.25,21.09 10.25,22.35 9.20,23.29 6.05,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="9.20,23.29 10.46,24.24 10.46,25.71 9.20,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,23.61 14.77,23.61 13.71,22.56 13.71,21.09 14.77,20.04 17.29,20.04 18.34,21.09 18.34,25.50 17.29,26.76 14.55,26.76 13.71,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_ba" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_BA (0xBA — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 9.20,20.04 10.25,21.09 10.25,22.35 9.20,23.29 6.05,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="9.20,23.29 10.46,24.24 10.46,25.71 9.20,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,26.76 16.02,20.04 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.55,24.45 17.50,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_bb" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_BB (0xBB — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 9.20,20.04 10.25,21.09 10.25,22.35 9.20,23.29 6.05,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="9.20,23.29 10.46,24.24 10.46,25.71 9.20,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,26.76 13.93,20.04 17.07,20.04 18.12,21.09 18.12,22.35 17.07,23.29 13.93,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.07,23.29 18.34,24.24 18.34,25.71 17.07,26.76 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_bc" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_BC (0xBC — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 9.20,20.04 10.25,21.09 10.25,22.35 9.20,23.29 6.05,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="9.20,23.29 10.46,24.24 10.46,25.71 9.20,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,21.09 17.29,20.04 14.77,20.04 13.71,21.09 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_bd" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_BD (0xBD — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 9.20,20.04 10.25,21.09 10.25,22.35 9.20,23.29 6.05,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="9.20,23.29 10.46,24.24 10.46,25.71 9.20,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,26.76 13.93,20.04 16.66,20.04 18.34,21.51 18.34,25.29 16.66,26.76 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_be" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_BE (0xBE — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 9.20,20.04 10.25,21.09 10.25,22.35 9.20,23.29 6.05,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="9.20,23.29 10.46,24.24 10.46,25.71 9.20,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_bf" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_BF (0xBF — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 9.20,20.04 10.25,21.09 10.25,22.35 9.20,23.29 6.05,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="9.20,23.29 10.46,24.24 10.46,25.71 9.20,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_c0" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_C0 (0xC0 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,21.09 9.41,20.04 6.89,20.04 5.84,21.09 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 18.34,26.76 13.71,26.76 13.71,20.04" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.13,26.34 17.91,20.46" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_c1" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_C1 (0xC1 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,21.09 9.41,20.04 6.89,20.04 5.84,21.09 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.55,21.51 16.23,20.04 16.23,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.13,26.76 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_c2" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_C2 (0xC2 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,21.09 9.41,20.04 6.89,20.04 5.84,21.09 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,21.30 14.77,20.04 17.50,20.04 18.34,21.30 18.34,22.56 13.71,26.76 18.55,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_c3" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_C3 (0xC3 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,21.09 9.41,20.04 6.89,20.04 5.84,21.09 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.67 14.77,20.04 17.50,20.04 18.34,21.30 18.34,22.56 17.07,23.40 15.19,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.07,23.40 18.34,24.24 18.34,25.71 17.50,26.76 14.77,26.76 13.71,25.92" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_c4" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_C4 (0xC4 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,21.09 9.41,20.04 6.89,20.04 5.84,21.09 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.50,26.76 17.50,20.04 13.71,24.45 18.55,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_c5" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_C5 (0xC5 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,21.09 9.41,20.04 6.89,20.04 5.84,21.09 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,23.19 17.29,23.19 18.34,24.24 18.34,25.71 17.29,26.76 14.55,26.76 13.71,25.92" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_c6" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_C6 (0xC6 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,21.09 9.41,20.04 6.89,20.04 5.84,21.09 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.91,20.67 16.86,20.04 14.77,20.04 13.71,21.30 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71 18.34,24.24 17.29,23.19 13.71,23.19" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_c7" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_C7 (0xC7 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,21.09 9.41,20.04 6.89,20.04 5.84,21.09 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 15.39,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_c8" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_C8 (0xC8 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,21.09 9.41,20.04 6.89,20.04 5.84,21.09 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.77,23.40 13.71,22.35 13.71,20.88 14.77,20.04 17.29,20.04 18.34,20.88 18.34,22.35 17.29,23.40 14.77,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.77,23.40 13.71,24.45 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71 18.34,24.45 17.29,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_c9" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_C9 (0xC9 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,21.09 9.41,20.04 6.89,20.04 5.84,21.09 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,23.61 14.77,23.61 13.71,22.56 13.71,21.09 14.77,20.04 17.29,20.04 18.34,21.09 18.34,25.50 17.29,26.76 14.55,26.76 13.71,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_ca" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_CA (0xCA — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,21.09 9.41,20.04 6.89,20.04 5.84,21.09 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,26.76 16.02,20.04 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.55,24.45 17.50,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_cb" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_CB (0xCB — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,21.09 9.41,20.04 6.89,20.04 5.84,21.09 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,26.76 13.93,20.04 17.07,20.04 18.12,21.09 18.12,22.35 17.07,23.29 13.93,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.07,23.29 18.34,24.24 18.34,25.71 17.07,26.76 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_cc" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_CC (0xCC — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,21.09 9.41,20.04 6.89,20.04 5.84,21.09 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,21.09 17.29,20.04 14.77,20.04 13.71,21.09 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_cd" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_CD (0xCD — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,21.09 9.41,20.04 6.89,20.04 5.84,21.09 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,26.76 13.93,20.04 16.66,20.04 18.34,21.51 18.34,25.29 16.66,26.76 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_ce" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_CE (0xCE — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,21.09 9.41,20.04 6.89,20.04 5.84,21.09 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_cf" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_CF (0xCF — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,21.09 9.41,20.04 6.89,20.04 5.84,21.09 5.84,25.71 6.89,26.76 9.41,26.76 10.46,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_d0" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_D0 (0xD0 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 8.78,20.04 10.46,21.51 10.46,25.29 8.78,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 18.34,26.76 13.71,26.76 13.71,20.04" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.13,26.34 17.91,20.46" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_d1" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_D1 (0xD1 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 8.78,20.04 10.46,21.51 10.46,25.29 8.78,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.55,21.51 16.23,20.04 16.23,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.13,26.76 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_d2" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_D2 (0xD2 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 8.78,20.04 10.46,21.51 10.46,25.29 8.78,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,21.30 14.77,20.04 17.50,20.04 18.34,21.30 18.34,22.56 13.71,26.76 18.55,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_d3" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_D3 (0xD3 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 8.78,20.04 10.46,21.51 10.46,25.29 8.78,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.67 14.77,20.04 17.50,20.04 18.34,21.30 18.34,22.56 17.07,23.40 15.19,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.07,23.40 18.34,24.24 18.34,25.71 17.50,26.76 14.77,26.76 13.71,25.92" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_d4" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_D4 (0xD4 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 8.78,20.04 10.46,21.51 10.46,25.29 8.78,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.50,26.76 17.50,20.04 13.71,24.45 18.55,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_d5" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_D5 (0xD5 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 8.78,20.04 10.46,21.51 10.46,25.29 8.78,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,23.19 17.29,23.19 18.34,24.24 18.34,25.71 17.29,26.76 14.55,26.76 13.71,25.92" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_d6" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_D6 (0xD6 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 8.78,20.04 10.46,21.51 10.46,25.29 8.78,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.91,20.67 16.86,20.04 14.77,20.04 13.71,21.30 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71 18.34,24.24 17.29,23.19 13.71,23.19" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_d7" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_D7 (0xD7 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 8.78,20.04 10.46,21.51 10.46,25.29 8.78,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 15.39,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_d8" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_D8 (0xD8 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 8.78,20.04 10.46,21.51 10.46,25.29 8.78,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.77,23.40 13.71,22.35 13.71,20.88 14.77,20.04 17.29,20.04 18.34,20.88 18.34,22.35 17.29,23.40 14.77,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.77,23.40 13.71,24.45 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71 18.34,24.45 17.29,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_d9" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_D9 (0xD9 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 8.78,20.04 10.46,21.51 10.46,25.29 8.78,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,23.61 14.77,23.61 13.71,22.56 13.71,21.09 14.77,20.04 17.29,20.04 18.34,21.09 18.34,25.50 17.29,26.76 14.55,26.76 13.71,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_da" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_DA (0xDA — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 8.78,20.04 10.46,21.51 10.46,25.29 8.78,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,26.76 16.02,20.04 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.55,24.45 17.50,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_db" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_DB (0xDB — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 8.78,20.04 10.46,21.51 10.46,25.29 8.78,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,26.76 13.93,20.04 17.07,20.04 18.12,21.09 18.12,22.35 17.07,23.29 13.93,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.07,23.29 18.34,24.24 18.34,25.71 17.07,26.76 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_dc" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_DC (0xDC — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 8.78,20.04 10.46,21.51 10.46,25.29 8.78,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,21.09 17.29,20.04 14.77,20.04 13.71,21.09 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_dd" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_DD (0xDD — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 8.78,20.04 10.46,21.51 10.46,25.29 8.78,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,26.76 13.93,20.04 16.66,20.04 18.34,21.51 18.34,25.29 16.66,26.76 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_de" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_DE (0xDE — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 8.78,20.04 10.46,21.51 10.46,25.29 8.78,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_df" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_DF (0xDF — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="6.05,26.76 6.05,20.04 8.78,20.04 10.46,21.51 10.46,25.29 8.78,26.76 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_e0" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_E0 (0xE0 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 18.34,26.76 13.71,26.76 13.71,20.04" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.13,26.34 17.91,20.46" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_e1" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_E1 (0xE1 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.55,21.51 16.23,20.04 16.23,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.13,26.76 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_e2" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_E2 (0xE2 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,21.30 14.77,20.04 17.50,20.04 18.34,21.30 18.34,22.56 13.71,26.76 18.55,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_e3" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_E3 (0xE3 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.67 14.77,20.04 17.50,20.04 18.34,21.30 18.34,22.56 17.07,23.40 15.19,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.07,23.40 18.34,24.24 18.34,25.71 17.50,26.76 14.77,26.76 13.71,25.92" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_e4" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_E4 (0xE4 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.50,26.76 17.50,20.04 13.71,24.45 18.55,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_e5" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_E5 (0xE5 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,23.19 17.29,23.19 18.34,24.24 18.34,25.71 17.29,26.76 14.55,26.76 13.71,25.92" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_e6" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_E6 (0xE6 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.91,20.67 16.86,20.04 14.77,20.04 13.71,21.30 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71 18.34,24.24 17.29,23.19 13.71,23.19" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_e7" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_E7 (0xE7 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 15.39,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_e8" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_E8 (0xE8 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.77,23.40 13.71,22.35 13.71,20.88 14.77,20.04 17.29,20.04 18.34,20.88 18.34,22.35 17.29,23.40 14.77,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.77,23.40 13.71,24.45 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71 18.34,24.45 17.29,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_e9" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_E9 (0xE9 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,23.61 14.77,23.61 13.71,22.56 13.71,21.09 14.77,20.04 17.29,20.04 18.34,21.09 18.34,25.50 17.29,26.76 14.55,26.76 13.71,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_ea" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_EA (0xEA — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,26.76 16.02,20.04 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.55,24.45 17.50,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_eb" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_EB (0xEB — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,26.76 13.93,20.04 17.07,20.04 18.12,21.09 18.12,22.35 17.07,23.29 13.93,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.07,23.29 18.34,24.24 18.34,25.71 17.07,26.76 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_ec" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_EC (0xEC — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,21.09 17.29,20.04 14.77,20.04 13.71,21.09 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_ed" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_ED (0xED — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,26.76 13.93,20.04 16.66,20.04 18.34,21.51 18.34,25.29 16.66,26.76 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_ee" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_EE (0xEE — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_ef" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_EF (0xEF — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76 10.46,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_f0" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_F0 (0xF0 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 18.34,26.76 13.71,26.76 13.71,20.04" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.13,26.34 17.91,20.46" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_f1" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_F1 (0xF1 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.55,21.51 16.23,20.04 16.23,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.13,26.76 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_f2" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_F2 (0xF2 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,21.30 14.77,20.04 17.50,20.04 18.34,21.30 18.34,22.56 13.71,26.76 18.55,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_f3" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_F3 (0xF3 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.67 14.77,20.04 17.50,20.04 18.34,21.30 18.34,22.56 17.07,23.40 15.19,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.07,23.40 18.34,24.24 18.34,25.71 17.50,26.76 14.77,26.76 13.71,25.92" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_f4" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_F4 (0xF4 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.50,26.76 17.50,20.04 13.71,24.45 18.55,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_f5" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_F5 (0xF5 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,23.19 17.29,23.19 18.34,24.24 18.34,25.71 17.29,26.76 14.55,26.76 13.71,25.92" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_f6" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_F6 (0xF6 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.91,20.67 16.86,20.04 14.77,20.04 13.71,21.30 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71 18.34,24.24 17.29,23.19 13.71,23.19" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_f7" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_F7 (0xF7 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 15.39,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_f8" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_F8 (0xF8 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.77,23.40 13.71,22.35 13.71,20.88 14.77,20.04 17.29,20.04 18.34,20.88 18.34,22.35 17.29,23.40 14.77,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.77,23.40 13.71,24.45 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71 18.34,24.45 17.29,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_f9" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_F9 (0xF9 — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,23.61 14.77,23.61 13.71,22.56 13.71,21.09 14.77,20.04 17.29,20.04 18.34,21.09 18.34,25.50 17.29,26.76 14.55,26.76 13.71,26.13" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_fa" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_FA (0xFA — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,26.76 16.02,20.04 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="14.55,24.45 17.50,24.45" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_fb" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_FB (0xFB — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,26.76 13.93,20.04 17.07,20.04 18.12,21.09 18.12,22.35 17.07,23.29 13.93,23.29" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.07,23.29 18.34,24.24 18.34,25.71 17.07,26.76 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_fc" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_FC (0xFC — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,21.09 17.29,20.04 14.77,20.04 13.71,21.09 13.71,25.71 14.77,26.76 17.29,26.76 18.34,25.71" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_fd" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_FD (0xFD — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,26.76 13.93,20.04 16.66,20.04 18.34,21.51 18.34,25.29 16.66,26.76 13.93,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_fe" viewBox="0 0 24 32">
+    <title>UNASSIGNED_REJECT_FE (0xFE — Reserved Control Symbol Pool)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCD34D" stroke-width="1"/>
+  <polygon points="12,4 18,14 6,14" fill="none" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="11.2" y="7.5" width="1.6" height="3.2" fill="#92400E"/>
+  <rect x="11.2" y="11.7" width="1.6" height="1.4" fill="#92400E"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76 18.34,26.76" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#92400E" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="byte_ff" viewBox="0 0 24 32">
+    <title>BANNED_STUCK_HIGH_ONES (0xFF — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <rect x="6.5" y="5" width="11" height="9" fill="#991B1B"/><line x1="8" y1="12.5" x2="16" y2="6.5" stroke="#FEF2F2" stroke-width="1.8"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>

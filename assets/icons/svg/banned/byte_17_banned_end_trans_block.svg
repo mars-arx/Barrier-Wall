@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 32" width="24" height="32" role="img" aria-label="BANNED_END_TRANS_BLOCK 0x17">
+  <title>BANNED_END_TRANS_BLOCK (0x17 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <rect x="6" y="5.5" width="7" height="8" fill="none" stroke="#991B1B" stroke-width="1.5"/><line x1="16.5" y1="4.5" x2="16.5" y2="14.5" stroke="#991B1B" stroke-width="2.0"/>
+  <polyline points="6.68,21.51 8.36,20.04 8.36,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.76 10.46,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.04 18.34,20.04 15.39,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

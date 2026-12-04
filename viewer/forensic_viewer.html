@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Barrier Wall — Read-Only Forensic Evidence Viewer</title>
+<style>
+  body { font-family: "Atkinson Hyperlegible Mono", "DejaVu Sans Mono", "Liberation Mono", "Courier New", monospace; background:#F8FAFC; color:#0F172A; margin:24px; font-size:13px; }
+  h1, h2 { color:#1E3A8A; }
+  .banner { background:#EFF6FF; border-left:4px solid #1D4ED8; padding:12px 16px; margin-bottom:18px; }
+  .warn { color:#92400E; font-weight:700; }
+  .pass { color:#166534; font-weight:700; background:#F0FDF4; }
+  .danger { color:#991B1B; }
+  .proof-card { background:#FEF2F2; border:1px solid #FCA5A5; border-radius:6px; padding:12px; margin-bottom:12px; }
+  table { width:100%; border-collapse:collapse; background:#FFFFFF; margin-bottom:20px; }
+  th, td { border:1px solid #CBD5E1; padding:8px; text-align:left; }
+  th { background:#E2E8F0; color:#1E3A8A; }
+</style>
+</head>
+<body>
+<h1>Barrier Wall — Strictly Read-Only Forensic Evidence Inspector</h1>
+<div id="summary-banner" class="banner"></div>
+<p><label><strong>Load Local Forensic JSON Bundle (Read-Only):</strong> <input id="bundle-file-input" type="file" accept=".json"/></label></p>
+<h2>1. Prototype Acceptance Tests (ACCEPTANCE_01_BORDER_GATE .. ACCEPTANCE_07_VETO_PERSISTENCE)</h2>
+<table><thead><tr><th>Acceptance Gate</th><th>Observed Result</th></tr></thead><tbody id="acceptance-table-body"></tbody></table>
+<h2>2. Single-Step Dual-Carrier Contradiction Proofs</h2>
+<div id="contradiction-proofs"></div>
+<h2>3. Causal-Tick Action Trace (TLA+ Trace Validation Feed)</h2>
+<table><thead><tr><th>Tick</th><th>Epoch</th><th>Trace Event</th><th>Gate Effect</th><th>Cause Disposition</th><th>Grow-Only Veto Set</th></tr></thead><tbody id="trace-table-body"></tbody></table>
+<script id="embedded-sample-bundle" type="application/json">{
+  "schema_version": "BARRIER_WALL_FORENSIC_BUNDLE_001",
+  "control_symbol_pool_status": "0_OF_127_ALLOCATED_UNASSIGNED_REJECT",
+  "qualification_boundary": "SIMULATION_HARNESS_STARTER_NOT_PHYSICAL_QUALIFIED",
+  "acceptance_tests": {
+    "ACCEPTANCE_01_BORDER_GATE": "PASS_ALL_34_BANNED_127_POOL_CRC_NONRETURN_EXPLICIT_EMPTY",
+    "ACCEPTANCE_02_TWO_ZONE_CATCHER": "PASS_ZERO_PARTIAL_LEAK_AND_HARD_WATERMARK_CUTOFF",
+    "ACCEPTANCE_03_DUAL_CARRIER": "PASS_BOTH_MASTERS_PRESERVED_TRUST_CONTRADICTED_LATCHED",
+    "ACCEPTANCE_04_CRASH_ROLLBACK": "PASS_MID_COMMIT_POST_RECOVERY_HOLD_AND_STALE_REJECT",
+    "ACCEPTANCE_05_CAROUSEL_SILENCE": "PASS_ZERO_GRACE_CUTOFF_AT_MAX_LAG_PLUS_ONE",
+    "ACCEPTANCE_06_SIDECAR_NARROWING": "PASS_NARROWING_ONLY_AND_FAIL_CLOSED_ON_SILENCE",
+    "ACCEPTANCE_07_VETO_PERSISTENCE": "PASS_NON_RECLOSING_VETO_AND_RECOVERY_TERMINATION"
+  },
+  "fault_campaign": {
+    "seeds_executed": 10000,
+    "valid_sealed": 1667,
+    "banned_byte_rejected": 1667,
+    "unassigned_pool_rejected": 1667,
+    "checksum_rejected": 1667,
+    "dual_carrier_contradicted": 1666,
+    "replay_rejected": 1666,
+    "invariant_violations": 0
+  },
+  "contradiction_proofs": [
+    {
+      "proof_type": "SINGLE_STEP_DUAL_CARRIER_CONTRADICTION",
+      "primary_direct_slot": 0,
+      "secondary_direct_slot": 1,
+      "first_diverging_byte_offset": 233,
+      "primary_master_sha256": "f76e2236f71e9966d52cca38af1e8d31ad12153af1f95fee66a10e6ed86f2c93",
+      "secondary_master_sha256": "a7379aa3861c4b8b2eb96bdef2b398045d5276006a1a97dd677d374324e2b2e9",
+      "verdict": "DISPOSITION_TRUST_CONTRADICTED"
+    }
+  ],
+  "causal_tick_trace": [
+    {
+      "causal_tick": 1,
+      "epoch_identifier": 1,
+      "event": "TRACE_UNILATERAL_VETO_LATCHED",
+      "checkpoint_phase": "CHECKPOINT_UNOPENED",
+      "gate_effect": "SAFETY_HOLD_PERSISTENT",
+      "cause_disposition": "EXPLICIT_VETO",
+      "grow_only_veto_set": [
+        "VETO_DIGEST_MISMATCH"
+      ],
+      "detail": "VETO_DIGEST_MISMATCH"
+    },
+    {
+      "causal_tick": 2,
+      "epoch_identifier": 1,
+      "event": "TRACE_GOLDEN_IMAGE_POST_RECOVERY_HOLD",
+      "checkpoint_phase": "CHECKPOINT_RECOVERY_QUARANTINED",
+      "gate_effect": "SAFETY_HOLD_PERSISTENT",
+      "cause_disposition": "POST_RECOVERY_HOLD",
+      "grow_only_veto_set": [
+        "VETO_DIGEST_MISMATCH"
+      ],
+      "detail": "vetoes_preserved_non_reclosing"
+    },
+    {
+      "causal_tick": 3,
+      "epoch_identifier": 1,
+      "event": "TRACE_RECOVERY_HARD_TERMINATED",
+      "checkpoint_phase": "CHECKPOINT_RECOVERY_QUARANTINED",
+      "gate_effect": "CELL_HALT",
+      "cause_disposition": "BOUND_RECOVERY_TERMINATED",
+      "grow_only_veto_set": [
+        "VETO_DIGEST_MISMATCH"
+      ],
+      "detail": "origins=4,depth=1"
+    },
+    {
+      "causal_tick": 4,
+      "epoch_identifier": 2,
+      "event": "TRACE_THRESHOLD_EPOCH_ROTATION",
+      "checkpoint_phase": "CHECKPOINT_UNOPENED",
+      "gate_effect": "PROCEED_ELIGIBLE",
+      "cause_disposition": "VERIFIED",
+      "grow_only_veto_set": [],
+      "detail": "new_epoch=2"
+    }
+  ]
+}</script>
+<script src="forensic_viewer.js"></script>
+</body>
+</html>

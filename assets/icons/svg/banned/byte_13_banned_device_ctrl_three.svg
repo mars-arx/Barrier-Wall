@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 32" width="24" height="32" role="img" aria-label="BANNED_DEVICE_CTRL_THREE 0x13">
+  <title>BANNED_DEVICE_CTRL_THREE (0x13 — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <rect x="6" y="5.5" width="12" height="8" fill="none" stroke="#991B1B" stroke-width="1.4"/><circle cx="8.5" cy="9.5" r="1.2" fill="#991B1B"/><circle cx="12" cy="9.5" r="1.2" fill="#991B1B"/><circle cx="15.5" cy="9.5" r="1.2" fill="#991B1B"/>
+  <polyline points="6.68,21.51 8.36,20.04 8.36,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.26,26.76 10.46,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.71,20.67 14.77,20.04 17.50,20.04 18.34,21.30 18.34,22.56 17.07,23.40 15.19,23.40" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="17.07,23.40 18.34,24.24 18.34,25.71 17.50,26.76 14.77,26.76 13.71,25.92" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

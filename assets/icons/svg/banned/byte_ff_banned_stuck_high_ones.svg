@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 32" width="24" height="32" role="img" aria-label="BANNED_STUCK_HIGH_ONES 0xFF">
+  <title>BANNED_STUCK_HIGH_ONES (0xFF — Permanently Banned)</title>
+  <rect x="1" y="1" width="22" height="30" rx="2" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <line x1="1" y1="16.8" x2="23" y2="16.8" stroke="#FCA5A5" stroke-width="1"/>
+  <rect x="6.5" y="5" width="11" height="9" fill="#991B1B"/><line x1="8" y1="12.5" x2="16" y2="6.5" stroke="#FEF2F2" stroke-width="1.8"/>
+  <polyline points="10.46,20.04 6.05,20.04 6.05,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="6.05,23.40 9.62,23.40" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="18.34,20.04 13.93,20.04 13.93,26.76" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="13.93,23.40 17.50,23.40" fill="none" stroke="#7F1D1D" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

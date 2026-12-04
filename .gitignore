@@ -1,0 +1,22 @@
+# Compiled binaries & build artifacts
+*.so
+*.dll
+*.dylib
+*.exe
+*.o
+*.obj
+*.clang
+bin/
+obj/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Formal checker temporary states
+states/
+*.dot
+
+# Local private workspace notes (never commit private provenance)
+private/
+*.local.*
+.env

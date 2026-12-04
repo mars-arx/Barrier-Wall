@@ -1,0 +1,94 @@
+{
+  "schema_bundle_name": "BARRIER_WALL_SOFTWALL_01_SCHEMAS_DRAFT_001",
+  "control_symbol_pool_allocated": 0,
+  "wire_plane_rule": "0x20-0x7E inert ASCII only; 0x00-0x1F, 0x7F, 0xFF permanently banned; 0x80-0xFE UNASSIGNED_REJECT",
+  "fixed_inert_bootstrap_header_216_bytes": [
+    {
+      "offset": "0..15",
+      "length": 16,
+      "field": "PROTOCOL_MARKER",
+      "value_rule": "BARRIER_WALL_001"
+    },
+    {
+      "offset": "16..23",
+      "length": 8,
+      "field": "EPOCH_IDENTIFIER",
+      "value_rule": "8-char uppercase hex"
+    },
+    {
+      "offset": "24..87",
+      "length": 64,
+      "field": "WALL_EPOCH_DIGEST",
+      "value_rule": "64-char hex SHA-256"
+    },
+    {
+      "offset": "88..95",
+      "length": 8,
+      "field": "CELL_LANE_IDENTIFIER",
+      "value_rule": "8-char alphanumeric"
+    },
+    {
+      "offset": "96..111",
+      "length": 16,
+      "field": "MESSAGE_IDENTIFIER",
+      "value_rule": "16-char uppercase hex"
+    },
+    {
+      "offset": "112..119",
+      "length": 8,
+      "field": "ORIGIN_LABEL",
+      "value_rule": "8-char alphanumeric (must != LOCAL_CELL_LABEL)"
+    },
+    {
+      "offset": "120..127",
+      "length": 8,
+      "field": "DESTINATION_LABEL",
+      "value_rule": "8-char alphanumeric"
+    },
+    {
+      "offset": "128..135",
+      "length": 8,
+      "field": "SEQUENCE_NUMBER",
+      "value_rule": "8-char uppercase hex strictly monotonic"
+    },
+    {
+      "offset": "136..199",
+      "length": 64,
+      "field": "PRIOR_CHUNK_DIGEST",
+      "value_rule": "64-char hex SHA-256 or explicit origin marker"
+    },
+    {
+      "offset": "200..207",
+      "length": 8,
+      "field": "PAYLOAD_LENGTH",
+      "value_rule": "8-char uppercase hex bounded by lane max"
+    },
+    {
+      "offset": "208..215",
+      "length": 8,
+      "field": "HEADER_CHECKSUM",
+      "value_rule": "8-char uppercase hex IEEE 802.3 CRC-32 of bytes 0..207"
+    }
+  ],
+  "layer_a_trust_reference_manifest_fields": [
+    "EPOCH_IDENTIFIER",
+    "WALL_EPOCH_DIGEST",
+    "PREVIOUS_EPOCH_HEAD",
+    "ACTIVE_VETO_SET_DIGEST",
+    "REVOCATION_EPOCH_ROOT",
+    "WITNESS_ROSTER_DIGEST",
+    "MANIFEST_SHA256",
+    "SLH_DSA_THRESHOLD_COSIGNATURES"
+  ],
+  "layer_c_witnessed_challenge_receipt_fields": [
+    "MESSAGE_IDENTIFIER",
+    "PRIOR_CHUNK_DIGEST",
+    "TRUST_REFERENCE_DIGEST",
+    "SIDECAR_DISPOSITION",
+    "OBSERVED_POST_STATE",
+    "SURVIVOR_AVAILABILITY_STATUS",
+    "EXCEPTION_CATCH_STATUS",
+    "RESPONSE_CONTRACT_COMPLIANCE",
+    "UNIFIED_DISPOSITION"
+  ]
+}

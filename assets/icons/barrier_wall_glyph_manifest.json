@@ -1,0 +1,2366 @@
+{
+  "manifest_name": "BARRIER_WALL_STANDARD_FONT_AND_REPLACEMENT_ICONS",
+  "version": "0.2-draft",
+  "control_symbol_pool_allocated": 0,
+  "control_symbol_pool_capacity": 127,
+  "standard_font_stack": {
+    "primary_standard": {
+      "family": "Atkinson Hyperlegible Mono",
+      "license": "SIL Open Font License 1.1",
+      "rationale": "Engineered by Braille Institute for unambiguous character distinction (slashed zero 0 vs O, serifed 1 vs I vs l, asymmetric 8 vs B), strict fixed-width metrics, redistributable offline and hosted on Google Fonts."
+    },
+    "secondary_linux_offline_fallback": {
+      "family": "DejaVu Sans Mono",
+      "license": "Bitstream Vera / Public Domain",
+      "rationale": "Pre-installed across Linux/BSD systems with slashed/dotted zero and strict monospace geometry."
+    },
+    "tertiary_universal_os_fallback": {
+      "family": "Liberation Mono, Courier New, monospace",
+      "rationale": "Bare-OS fallback strictly for 0x20-0x7E inert ASCII."
+    }
+  },
+  "icon_geometry_contract": {
+    "byte_icon_viewbox": "0 0 24 32",
+    "status_badge_viewbox": "0 0 24 24",
+    "internal_text_tags_allowed": "FORBIDDEN_ZERO_FONT_DEPENDENCY",
+    "rendering_mechanism": "PURE_VECTOR_GEOMETRY_AND_STROKE_HEX_PATHS_WITH_SLASHED_ZERO"
+  },
+  "status_badges": [
+    {
+      "label": "STATUS_HARDWALL_ALERT",
+      "svg_path": "svg/status_badges/badge_hardwall_red.svg",
+      "sha256": "648a4c23341c4691e5c2d7ba651eff5327afd4af2a53e188a659a19e56bd53f2"
+    },
+    {
+      "label": "STATUS_SOFTWALL_DEFER",
+      "svg_path": "svg/status_badges/badge_softwall_yellow.svg",
+      "sha256": "e3dbc524a843ce59c9802f2410672751181b03dc89af4e462236d38a091dfde3"
+    },
+    {
+      "label": "STATUS_VERIFIED_PASS",
+      "svg_path": "svg/status_badges/badge_verified_green.svg",
+      "sha256": "809108bd4353c47e4641af27cec54822e9558fd135adbf6623756521f91a588d"
+    },
+    {
+      "label": "STATUS_ENTITY_SCOPE",
+      "svg_path": "svg/status_badges/badge_entity_blue.svg",
+      "sha256": "7849fcc780d2dac1aba8b085bd90ff3c72542c7faaa4eefc42e2c21ab75b9a4f"
+    },
+    {
+      "label": "STATUS_CONSTITUTIONAL_INVARIANT",
+      "svg_path": "svg/status_badges/badge_invariant_purple.svg",
+      "sha256": "c9e1396c9164331ce059cac200cd76e4b16cab49a23af2266b8508c98a8b43a9"
+    },
+    {
+      "label": "STATUS_RECOVERY_SUSTAINING_SYSTEM",
+      "svg_path": "svg/status_badges/badge_recovery_system.svg",
+      "sha256": "aceb35bd6a4fc9b0e887da751fb7b8ee59f9bd3b336651713939af0496c7fa46"
+    }
+  ],
+  "byte_table": [
+    {
+      "hex": "0x00",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_NULL_ZERO",
+      "visual_form": "Slashed Empty Circle",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_00_banned_null_zero.svg",
+      "sha256": "9483c001ea9f835f88f72acd09f270068981eb48a38a9633dc481feca9782802"
+    },
+    {
+      "hex": "0x01",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_START_HEADING",
+      "visual_form": "Top Bracket Arrow",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_01_banned_start_heading.svg",
+      "sha256": "ac48503555834f65dcf677b3f242da3ab2e6584d6c506cf82b2ead924e20c9c7"
+    },
+    {
+      "hex": "0x02",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_START_TEXT",
+      "visual_form": "Right Entry Gate",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_02_banned_start_text.svg",
+      "sha256": "684149a6750e1e214f0e384fef5bf9463c230f347b7c121edd7c1403c560a105"
+    },
+    {
+      "hex": "0x03",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_END_TEXT",
+      "visual_form": "Left Stop Gate",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_03_banned_end_text.svg",
+      "sha256": "5352b9d6e91ac36cecd5358f419e0125ad763835321a43411dca2315ecbf6711"
+    },
+    {
+      "hex": "0x04",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_END_TRANSMIT",
+      "visual_form": "Closed Diamond Stop",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_04_banned_end_transmit.svg",
+      "sha256": "8256a77250613ef4dbfc5a6d0dc6249d02b4ea7100ff080194fbea93f5fc0bcc"
+    },
+    {
+      "hex": "0x05",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_ENQUIRY_PING",
+      "visual_form": "Question Hook",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_05_banned_enquiry_ping.svg",
+      "sha256": "a844fbdf1d277ad03af9734174fb51097ea3ffefdbfefb42d12c0ef7ef2dd6f9"
+    },
+    {
+      "hex": "0x06",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_ACKNOWLEDGE_BACK",
+      "visual_form": "Blocked Reverse",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_06_banned_acknowledge_back.svg",
+      "sha256": "0b233251d93bb7be16166c19f1ae2ddf3c5d43178f9c65b19b16d6d63d5fc0fc"
+    },
+    {
+      "hex": "0x07",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_AUDIBLE_BELL",
+      "visual_form": "Alert Bell Outline",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_07_banned_audible_bell.svg",
+      "sha256": "2071330d2ade6b384c827f3ec3bba3e63ef78d64571b4f129e4d8254307eea49"
+    },
+    {
+      "hex": "0x08",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_BACKSPACE_STEP",
+      "visual_form": "Left Erase Arrow",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_08_banned_backspace_step.svg",
+      "sha256": "36b93895cc9685902dfb2d8c7dd860f5b89bf38e4c5d90a75c52ff9c49cffc79"
+    },
+    {
+      "hex": "0x09",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_HORIZONTAL_TAB",
+      "visual_form": "Right Tab Stop",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_09_banned_horizontal_tab.svg",
+      "sha256": "94385c11e17a2ae2c6c7c43e8ba683d6f7bdda270d1eba1dec64e5f327a3bfd8"
+    },
+    {
+      "hex": "0x0A",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_LINE_FEED",
+      "visual_form": "Down Step Arrow",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_0a_banned_line_feed.svg",
+      "sha256": "f678bbd0dbe6d9be52967987fe0114e93afbf67102725ea8aa8de20025c6f1ed"
+    },
+    {
+      "hex": "0x0B",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_VERTICAL_TAB",
+      "visual_form": "Down Tab Stop",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_0b_banned_vertical_tab.svg",
+      "sha256": "132d17b79a738361629d8a52b5253fca019da93158a3261924de1ffc11624142"
+    },
+    {
+      "hex": "0x0C",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_FORM_FEED",
+      "visual_form": "Page Break Bar",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_0c_banned_form_feed.svg",
+      "sha256": "534caea270ac0c4295c3a7ab6d9092d608535a8670d524d3207b25656c851581"
+    },
+    {
+      "hex": "0x0D",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_CARRIAGE_RETURN",
+      "visual_form": "Hooked Return Arrow",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_0d_banned_carriage_return.svg",
+      "sha256": "e38685f1bbeb5d08ed1f695dac67cfaced16215e612e0153069e141e8dab3038"
+    },
+    {
+      "hex": "0x0E",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_SHIFT_OUT",
+      "visual_form": "Upward Triangle",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_0e_banned_shift_out.svg",
+      "sha256": "a98e18c6cb93273711a663fcf463e38477602aca291d2d162713a97180d301b2"
+    },
+    {
+      "hex": "0x0F",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_SHIFT_IN",
+      "visual_form": "Downward Triangle",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_0f_banned_shift_in.svg",
+      "sha256": "7b8cd588f7c90abda20c294af4fe561d82bc3ed9cc3143fdb9cf2d63aea0e9c1"
+    },
+    {
+      "hex": "0x10",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_DATA_LINK_ESCAPE",
+      "visual_form": "Double Slash Escape",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_10_banned_data_link_escape.svg",
+      "sha256": "55c078c4b2da775e82c2cca247c73ee2f6d6451a8894a9a354fd44e2da5c3ad4"
+    },
+    {
+      "hex": "0x11",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_DEVICE_CTRL_ONE",
+      "visual_form": "Device Box One",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_11_banned_device_ctrl_one.svg",
+      "sha256": "cbbe8a1ff5c7cd1e4e2257e883f40976de71f36ae254dc6ee3a9f6453d858982"
+    },
+    {
+      "hex": "0x12",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_DEVICE_CTRL_TWO",
+      "visual_form": "Device Box Two",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_12_banned_device_ctrl_two.svg",
+      "sha256": "538ffc2c741a32c262088eac1d14d92ba4b51020024668128793ed680eae65cc"
+    },
+    {
+      "hex": "0x13",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_DEVICE_CTRL_THREE",
+      "visual_form": "Device Box Three",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_13_banned_device_ctrl_three.svg",
+      "sha256": "6cff56c84dcfcee66acdc87bd85b14f06ba3bea055ca91e017f831954105f507"
+    },
+    {
+      "hex": "0x14",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_DEVICE_CTRL_FOUR",
+      "visual_form": "Device Box Four",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_14_banned_device_ctrl_four.svg",
+      "sha256": "ce5c42c5e87a471a0c3fec02149044525708c5bd6bcb2b647ea24fac378520bb"
+    },
+    {
+      "hex": "0x15",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_NEGATIVE_ACK",
+      "visual_form": "Crossed Reject Ring",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_15_banned_negative_ack.svg",
+      "sha256": "ac7e9b4c8b0569cec3dc28fdaf560733b25b8e4fd22495277e01d1a1fe7767a7"
+    },
+    {
+      "hex": "0x16",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_SYNC_IDLE",
+      "visual_form": "Sync Wave Bar",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_16_banned_sync_idle.svg",
+      "sha256": "a9b8e7a23fee910a7cfc94e25423f5ee2d05792c862166d25430ee3c85c957c5"
+    },
+    {
+      "hex": "0x17",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_END_TRANS_BLOCK",
+      "visual_form": "Block Wall Stop",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_17_banned_end_trans_block.svg",
+      "sha256": "c55291bfa1cfc4ad5a0a900ed16f956e708b08bc0af989e15be741d52c9dccf8"
+    },
+    {
+      "hex": "0x18",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_CANCEL_SIGNAL",
+      "visual_form": "Heavy Cross Cancel",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_18_banned_cancel_signal.svg",
+      "sha256": "fcb59e16569d331fba757d624877647d19dec989b66f66b4920cf51ec4dfadab"
+    },
+    {
+      "hex": "0x19",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_END_MEDIUM",
+      "visual_form": "Double End Bars",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_19_banned_end_medium.svg",
+      "sha256": "d92a68c1df01aba35e22638377f6fd9f2746d6f12c07635b5c24a3cedf933f41"
+    },
+    {
+      "hex": "0x1A",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_SUBSTITUTE_CHAR",
+      "visual_form": "Swap Broken Arrows",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_1a_banned_substitute_char.svg",
+      "sha256": "09d285ed8ea3d0f7d60be6fc6ba19c5a62a44c75eef38deeadf913fd9e344ed8"
+    },
+    {
+      "hex": "0x1B",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_ESCAPE_INJECT",
+      "visual_form": "Slashed Shield",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_1b_banned_escape_inject.svg",
+      "sha256": "c483568434aa8194fec23a48722940ddbf4ff962c64cfba2011d5af4f1ce1cd3"
+    },
+    {
+      "hex": "0x1C",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_FILE_SEPARATOR",
+      "visual_form": "Quad Split Bars",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_1c_banned_file_separator.svg",
+      "sha256": "080d7a1f2c1944d0c484200fe43abb8738da1d1eadc3c55038bcb591058194e5"
+    },
+    {
+      "hex": "0x1D",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_GROUP_SEPARATOR",
+      "visual_form": "Triple Split Bars",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_1d_banned_group_separator.svg",
+      "sha256": "db02f99b4790e73e5b9b7401a4f4431aae91328a812413d9420d5d5e8e8fde81"
+    },
+    {
+      "hex": "0x1E",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_RECORD_SEPARATOR",
+      "visual_form": "Double Split Bars",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_1e_banned_record_separator.svg",
+      "sha256": "0196119ab28535fe0504d081a562559a561755c63cd6746d62e31f64467ba36f"
+    },
+    {
+      "hex": "0x1F",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_UNIT_SEPARATOR",
+      "visual_form": "Single Split Bar",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_1f_banned_unit_separator.svg",
+      "sha256": "d4200058b416972e09129fe4779c7c2d2cf02cac47dc5c4247dfa19e118182db"
+    },
+    {
+      "hex": "0x20",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_VISIBLE_SPACE",
+      "visual_form": "Standard Space (Optional Forensic Bracket SVG)",
+      "rendering_mode": "STANDARD_FONT_WITH_FORENSIC_SVG_OPTION",
+      "svg_path": "svg/inert_visible/byte_20_inert_visible_space.svg",
+      "sha256": "604602cc00c0c45ae640d3c2c7e62d81e66d25632cbdc491c8386c5c65c38f32"
+    },
+    {
+      "hex": "0x21",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_21",
+      "visual_form": "!",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x22",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_22",
+      "visual_form": "\"",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x23",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_23",
+      "visual_form": "#",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x24",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_24",
+      "visual_form": "$",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x25",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_25",
+      "visual_form": "%",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x26",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_26",
+      "visual_form": "&",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x27",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_27",
+      "visual_form": "'",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x28",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_28",
+      "visual_form": "(",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x29",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_29",
+      "visual_form": ")",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x2A",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_2A",
+      "visual_form": "*",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x2B",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_2B",
+      "visual_form": "+",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x2C",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_2C",
+      "visual_form": ",",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x2D",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_2D",
+      "visual_form": "-",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x2E",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_2E",
+      "visual_form": ".",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x2F",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_2F",
+      "visual_form": "/",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x30",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_30",
+      "visual_form": "0",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x31",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_31",
+      "visual_form": "1",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x32",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_32",
+      "visual_form": "2",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x33",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_33",
+      "visual_form": "3",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x34",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_34",
+      "visual_form": "4",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x35",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_35",
+      "visual_form": "5",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x36",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_36",
+      "visual_form": "6",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x37",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_37",
+      "visual_form": "7",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x38",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_38",
+      "visual_form": "8",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x39",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_39",
+      "visual_form": "9",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x3A",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_3A",
+      "visual_form": ":",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x3B",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_3B",
+      "visual_form": ";",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x3C",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_3C",
+      "visual_form": "<",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x3D",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_3D",
+      "visual_form": "=",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x3E",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_3E",
+      "visual_form": ">",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x3F",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_3F",
+      "visual_form": "?",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x40",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_40",
+      "visual_form": "@",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x41",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_41",
+      "visual_form": "A",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x42",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_42",
+      "visual_form": "B",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x43",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_43",
+      "visual_form": "C",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x44",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_44",
+      "visual_form": "D",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x45",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_45",
+      "visual_form": "E",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x46",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_46",
+      "visual_form": "F",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x47",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_47",
+      "visual_form": "G",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x48",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_48",
+      "visual_form": "H",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x49",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_49",
+      "visual_form": "I",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x4A",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_4A",
+      "visual_form": "J",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x4B",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_4B",
+      "visual_form": "K",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x4C",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_4C",
+      "visual_form": "L",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x4D",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_4D",
+      "visual_form": "M",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x4E",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_4E",
+      "visual_form": "N",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x4F",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_4F",
+      "visual_form": "O",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x50",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_50",
+      "visual_form": "P",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x51",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_51",
+      "visual_form": "Q",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x52",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_52",
+      "visual_form": "R",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x53",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_53",
+      "visual_form": "S",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x54",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_54",
+      "visual_form": "T",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x55",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_55",
+      "visual_form": "U",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x56",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_56",
+      "visual_form": "V",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x57",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_57",
+      "visual_form": "W",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x58",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_58",
+      "visual_form": "X",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x59",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_59",
+      "visual_form": "Y",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x5A",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_5A",
+      "visual_form": "Z",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x5B",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_5B",
+      "visual_form": "[",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x5C",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_5C",
+      "visual_form": "\\",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x5D",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_5D",
+      "visual_form": "]",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x5E",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_5E",
+      "visual_form": "^",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x5F",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_5F",
+      "visual_form": "_",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x60",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_60",
+      "visual_form": "`",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x61",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_61",
+      "visual_form": "a",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x62",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_62",
+      "visual_form": "b",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x63",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_63",
+      "visual_form": "c",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x64",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_64",
+      "visual_form": "d",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x65",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_65",
+      "visual_form": "e",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x66",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_66",
+      "visual_form": "f",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x67",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_67",
+      "visual_form": "g",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x68",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_68",
+      "visual_form": "h",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x69",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_69",
+      "visual_form": "i",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x6A",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_6A",
+      "visual_form": "j",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x6B",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_6B",
+      "visual_form": "k",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x6C",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_6C",
+      "visual_form": "l",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x6D",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_6D",
+      "visual_form": "m",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x6E",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_6E",
+      "visual_form": "n",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x6F",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_6F",
+      "visual_form": "o",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x70",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_70",
+      "visual_form": "p",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x71",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_71",
+      "visual_form": "q",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x72",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_72",
+      "visual_form": "r",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x73",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_73",
+      "visual_form": "s",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x74",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_74",
+      "visual_form": "t",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x75",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_75",
+      "visual_form": "u",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x76",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_76",
+      "visual_form": "v",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x77",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_77",
+      "visual_form": "w",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x78",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_78",
+      "visual_form": "x",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x79",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_79",
+      "visual_form": "y",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x7A",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_7A",
+      "visual_form": "z",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x7B",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_7B",
+      "visual_form": "{",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x7C",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_7C",
+      "visual_form": "|",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x7D",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_7D",
+      "visual_form": "}",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x7E",
+      "partition": "INERT_DATA_PLANE",
+      "label": "INERT_ASCII_7E",
+      "visual_form": "~",
+      "rendering_mode": "STANDARD_MONOSPACE_FONT_DIRECT",
+      "svg_path": "NOT_APPLICABLE_STANDARD_FONT_GLYPH",
+      "sha256": "NOT_APPLICABLE_STANDARD_FONT_GLYPH"
+    },
+    {
+      "hex": "0x7F",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_DELETE_CONTROL",
+      "visual_form": "Crossed Delete Box",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_7f_banned_delete_control.svg",
+      "sha256": "a3101ebe290648bf5d800119e99f5dd2900bf33248f1ad1806038e36fbbd4ee5"
+    },
+    {
+      "hex": "0x80",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_80",
+      "visual_form": "Amber Hatched Reject Card (80)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_80_unassigned_reject.svg",
+      "sha256": "52cb1d127231b9a419f415c0792a5481095441a6bfa590dedcb82196ccec4dc7"
+    },
+    {
+      "hex": "0x81",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_81",
+      "visual_form": "Amber Hatched Reject Card (81)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_81_unassigned_reject.svg",
+      "sha256": "5db2d3e6c9e511cec83b2409eb6ec5e8aad5972ac319f689227c2c77ef6bc876"
+    },
+    {
+      "hex": "0x82",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_82",
+      "visual_form": "Amber Hatched Reject Card (82)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_82_unassigned_reject.svg",
+      "sha256": "45a0280853a946950bea544e6b0ac09db1f99187532d0186b2d4446fb82b54a0"
+    },
+    {
+      "hex": "0x83",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_83",
+      "visual_form": "Amber Hatched Reject Card (83)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_83_unassigned_reject.svg",
+      "sha256": "2fff38ebecf5bada1f759fac98ffcf8729937817ed343e87dfb7aabca1e28835"
+    },
+    {
+      "hex": "0x84",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_84",
+      "visual_form": "Amber Hatched Reject Card (84)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_84_unassigned_reject.svg",
+      "sha256": "d090b1cd104299fa5b90fd3c0d8385e5e902df1101ed6fb0e827c4c57c8c6f3d"
+    },
+    {
+      "hex": "0x85",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_85",
+      "visual_form": "Amber Hatched Reject Card (85)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_85_unassigned_reject.svg",
+      "sha256": "268419b0b2881d6cef4ca53e03202a42627e33a6a75e3cb3ad11e6b49eafcc52"
+    },
+    {
+      "hex": "0x86",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_86",
+      "visual_form": "Amber Hatched Reject Card (86)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_86_unassigned_reject.svg",
+      "sha256": "08cb6e652668b6e2c66bbe8bafb0829b0e711294d8b4f1ff41af17383b7f7e2d"
+    },
+    {
+      "hex": "0x87",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_87",
+      "visual_form": "Amber Hatched Reject Card (87)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_87_unassigned_reject.svg",
+      "sha256": "21b5ca925efa0dbe06839b4d1e6776a8756c3a3fa0ae026738ed102baaf5c914"
+    },
+    {
+      "hex": "0x88",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_88",
+      "visual_form": "Amber Hatched Reject Card (88)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_88_unassigned_reject.svg",
+      "sha256": "9fc8755fcc55d0bd0a6bb0110601afaa7292d0dca9a6417ce04eb2dbf192ca0e"
+    },
+    {
+      "hex": "0x89",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_89",
+      "visual_form": "Amber Hatched Reject Card (89)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_89_unassigned_reject.svg",
+      "sha256": "e8345db5c326802a91d71d653fff83664b98f57d473e51733d8299d978b6c689"
+    },
+    {
+      "hex": "0x8A",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_8A",
+      "visual_form": "Amber Hatched Reject Card (8A)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_8a_unassigned_reject.svg",
+      "sha256": "4b5a0cc7c11f615923ee512eb73baa8b071d2d6850e732a9989ed3cf5a05ed52"
+    },
+    {
+      "hex": "0x8B",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_8B",
+      "visual_form": "Amber Hatched Reject Card (8B)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_8b_unassigned_reject.svg",
+      "sha256": "31833a916f03b7a3d92f3595290662eee68d8d553e74b0757de925b41a6b84fa"
+    },
+    {
+      "hex": "0x8C",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_8C",
+      "visual_form": "Amber Hatched Reject Card (8C)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_8c_unassigned_reject.svg",
+      "sha256": "6aebcb93182cec43d2fd5980fb970ff907293afd450ac2924ee651bcf099eff2"
+    },
+    {
+      "hex": "0x8D",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_8D",
+      "visual_form": "Amber Hatched Reject Card (8D)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_8d_unassigned_reject.svg",
+      "sha256": "c8e0c69c448475db77a0c0511ed7a9956978987380fee63477175dbc3d775d72"
+    },
+    {
+      "hex": "0x8E",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_8E",
+      "visual_form": "Amber Hatched Reject Card (8E)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_8e_unassigned_reject.svg",
+      "sha256": "e7484ac852af44005aa5b506aac517a2be9688d40be32b6aaef2abe915c37f0e"
+    },
+    {
+      "hex": "0x8F",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_8F",
+      "visual_form": "Amber Hatched Reject Card (8F)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_8f_unassigned_reject.svg",
+      "sha256": "7862668adea9f027a2220582acbd1410a99bd131cbbf0303e8b5a3326c2dd34a"
+    },
+    {
+      "hex": "0x90",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_90",
+      "visual_form": "Amber Hatched Reject Card (90)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_90_unassigned_reject.svg",
+      "sha256": "22c347f6e70ed36439134a8b4a02f253028ce0fb1ecb2bfdf5417d92bd3fe481"
+    },
+    {
+      "hex": "0x91",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_91",
+      "visual_form": "Amber Hatched Reject Card (91)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_91_unassigned_reject.svg",
+      "sha256": "46b974caf8d71a5825b32151d2f19bed9ff5791c1ffa4d9e37bdfe7e98e79569"
+    },
+    {
+      "hex": "0x92",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_92",
+      "visual_form": "Amber Hatched Reject Card (92)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_92_unassigned_reject.svg",
+      "sha256": "608b37db1b7ef3d6748db640c98daec041efcdf3044a98957dfc41fd7935f41b"
+    },
+    {
+      "hex": "0x93",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_93",
+      "visual_form": "Amber Hatched Reject Card (93)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_93_unassigned_reject.svg",
+      "sha256": "cd76faff46b1fb123e6fc81a78a456daf9c7d4993d6d370d5488797ea90d6b50"
+    },
+    {
+      "hex": "0x94",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_94",
+      "visual_form": "Amber Hatched Reject Card (94)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_94_unassigned_reject.svg",
+      "sha256": "e2626bda052de989787e68d76c40fe24287e5e34534366309787641175964012"
+    },
+    {
+      "hex": "0x95",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_95",
+      "visual_form": "Amber Hatched Reject Card (95)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_95_unassigned_reject.svg",
+      "sha256": "af9be7f276eadcbe11d2dfa730dfc4e2d15f4e87379836f3e9f89e8cd825f238"
+    },
+    {
+      "hex": "0x96",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_96",
+      "visual_form": "Amber Hatched Reject Card (96)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_96_unassigned_reject.svg",
+      "sha256": "a48f25523e5d61a258122670318c45119001cf571b29c1f91e12251c90ef607d"
+    },
+    {
+      "hex": "0x97",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_97",
+      "visual_form": "Amber Hatched Reject Card (97)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_97_unassigned_reject.svg",
+      "sha256": "0b47958e5959d38f9966441884c300dc24b49bad6ca4f98f420356582b30fd50"
+    },
+    {
+      "hex": "0x98",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_98",
+      "visual_form": "Amber Hatched Reject Card (98)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_98_unassigned_reject.svg",
+      "sha256": "f4b6ea3a607ec39271bd0ed7ee2aa05fcc84e834c1a001d993ddb9a79e7b1bbd"
+    },
+    {
+      "hex": "0x99",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_99",
+      "visual_form": "Amber Hatched Reject Card (99)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_99_unassigned_reject.svg",
+      "sha256": "25ace6dfb7944e47b4d05d1d22bd9676463a59b7e7d2662fd9857f0d413ca9dc"
+    },
+    {
+      "hex": "0x9A",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_9A",
+      "visual_form": "Amber Hatched Reject Card (9A)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_9a_unassigned_reject.svg",
+      "sha256": "c11b47596b8dd0616d3bd4d84fa0663eaac2e97edbc6787ddb7bca76c01a6cbb"
+    },
+    {
+      "hex": "0x9B",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_9B",
+      "visual_form": "Amber Hatched Reject Card (9B)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_9b_unassigned_reject.svg",
+      "sha256": "b52e4c5eeed81953d1e01c1c65f4b5f37300d5bae22b91155b0774ed42834f9e"
+    },
+    {
+      "hex": "0x9C",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_9C",
+      "visual_form": "Amber Hatched Reject Card (9C)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_9c_unassigned_reject.svg",
+      "sha256": "881873f267a0e69430225fb04504866cbe25660f3e7e9ebd7bcc355ac00d9f38"
+    },
+    {
+      "hex": "0x9D",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_9D",
+      "visual_form": "Amber Hatched Reject Card (9D)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_9d_unassigned_reject.svg",
+      "sha256": "d7e77107d543464db6a5d554d9bd91826b617f5f90023153425bfe7b3ba70249"
+    },
+    {
+      "hex": "0x9E",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_9E",
+      "visual_form": "Amber Hatched Reject Card (9E)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_9e_unassigned_reject.svg",
+      "sha256": "7f3814b8057e8320eff5384aebac5c7529fa16cca80eaf5d7a56eb8553663d7b"
+    },
+    {
+      "hex": "0x9F",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_9F",
+      "visual_form": "Amber Hatched Reject Card (9F)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_9f_unassigned_reject.svg",
+      "sha256": "4dce2d2e216b076af44f652ccb981dd05d7f44a09ef9162a055898b781483e7c"
+    },
+    {
+      "hex": "0xA0",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_A0",
+      "visual_form": "Amber Hatched Reject Card (A0)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_a0_unassigned_reject.svg",
+      "sha256": "d4affbbbdc505636a2d08d9d39dfa69393f9a3a46fb90e1f4129f445eb6746fe"
+    },
+    {
+      "hex": "0xA1",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_A1",
+      "visual_form": "Amber Hatched Reject Card (A1)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_a1_unassigned_reject.svg",
+      "sha256": "dcb8aef9a11c9caed183954f5073db73fdc485694da29117538a66a78238d133"
+    },
+    {
+      "hex": "0xA2",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_A2",
+      "visual_form": "Amber Hatched Reject Card (A2)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_a2_unassigned_reject.svg",
+      "sha256": "98281a08687e5abde969f606d9acced64f44cde8155295a7955104311c6f6576"
+    },
+    {
+      "hex": "0xA3",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_A3",
+      "visual_form": "Amber Hatched Reject Card (A3)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_a3_unassigned_reject.svg",
+      "sha256": "182ad139143ea047b6bedd31a550371d937764dc641588a7949a8aa7079c1300"
+    },
+    {
+      "hex": "0xA4",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_A4",
+      "visual_form": "Amber Hatched Reject Card (A4)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_a4_unassigned_reject.svg",
+      "sha256": "6cbbc928a7039ad5d92cd33cd44b4c48528dd82c9a77ced54547748ee313327c"
+    },
+    {
+      "hex": "0xA5",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_A5",
+      "visual_form": "Amber Hatched Reject Card (A5)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_a5_unassigned_reject.svg",
+      "sha256": "48be9fbef885ceaeb79ce2be656f0735b96b5651679f7a71f10a87fff2eb060c"
+    },
+    {
+      "hex": "0xA6",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_A6",
+      "visual_form": "Amber Hatched Reject Card (A6)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_a6_unassigned_reject.svg",
+      "sha256": "744e348cfbc94c17eeb79687b4d9c89f0a63fbfc60ae0f76797d499f2fa46e6b"
+    },
+    {
+      "hex": "0xA7",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_A7",
+      "visual_form": "Amber Hatched Reject Card (A7)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_a7_unassigned_reject.svg",
+      "sha256": "ac54aedff5ece6de68f1f0f3afd881330ba965ec2d9163e81c6f17d8786fa34d"
+    },
+    {
+      "hex": "0xA8",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_A8",
+      "visual_form": "Amber Hatched Reject Card (A8)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_a8_unassigned_reject.svg",
+      "sha256": "b84d326f6980ba743a33d67205df2a9731dc71dce7438848f81fe07085734636"
+    },
+    {
+      "hex": "0xA9",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_A9",
+      "visual_form": "Amber Hatched Reject Card (A9)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_a9_unassigned_reject.svg",
+      "sha256": "67100ec9c354d17bf2783b72561200142f396618c7f55e705b7c36f2ac3a3e34"
+    },
+    {
+      "hex": "0xAA",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_AA",
+      "visual_form": "Amber Hatched Reject Card (AA)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_aa_unassigned_reject.svg",
+      "sha256": "66fd7b0b33e22b9e92aab6112b5d2302f92aa1f0dd776c6b30a3295402735ad1"
+    },
+    {
+      "hex": "0xAB",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_AB",
+      "visual_form": "Amber Hatched Reject Card (AB)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_ab_unassigned_reject.svg",
+      "sha256": "334c5d8cddb7e9b463eef39a32a023c85b76eceb34972838c0e5a1e79d3e7bf2"
+    },
+    {
+      "hex": "0xAC",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_AC",
+      "visual_form": "Amber Hatched Reject Card (AC)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_ac_unassigned_reject.svg",
+      "sha256": "274175d2a94009d3f07d5b91f2a1c57fcc7b8b4122786ce4128ac1c4fb356cdb"
+    },
+    {
+      "hex": "0xAD",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_AD",
+      "visual_form": "Amber Hatched Reject Card (AD)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_ad_unassigned_reject.svg",
+      "sha256": "90727d609bf0ae166c1a56e0ce458a4cb9379037de07e6409032468b9a79b0f5"
+    },
+    {
+      "hex": "0xAE",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_AE",
+      "visual_form": "Amber Hatched Reject Card (AE)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_ae_unassigned_reject.svg",
+      "sha256": "800ef0c92f6e1b3aefdf57944846036b7e7f96e50d710abf5578aa511d31f457"
+    },
+    {
+      "hex": "0xAF",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_AF",
+      "visual_form": "Amber Hatched Reject Card (AF)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_af_unassigned_reject.svg",
+      "sha256": "7a543e52beb4f27595243a980ab01640ba6156f10a481d14a10cd4a838ea7b6e"
+    },
+    {
+      "hex": "0xB0",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_B0",
+      "visual_form": "Amber Hatched Reject Card (B0)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_b0_unassigned_reject.svg",
+      "sha256": "54eba4f806591e890775302dd33be7704f8582f1aed7d56e87bca66e66abece9"
+    },
+    {
+      "hex": "0xB1",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_B1",
+      "visual_form": "Amber Hatched Reject Card (B1)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_b1_unassigned_reject.svg",
+      "sha256": "6b95764699f785600911c8ac50502b32faf0fff2a10f9bec1185fa17c8c6964b"
+    },
+    {
+      "hex": "0xB2",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_B2",
+      "visual_form": "Amber Hatched Reject Card (B2)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_b2_unassigned_reject.svg",
+      "sha256": "1bfd039a76dea073f4fe8d85e47ad86420bbc8b6e61afb3af88a3b56a4b942f8"
+    },
+    {
+      "hex": "0xB3",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_B3",
+      "visual_form": "Amber Hatched Reject Card (B3)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_b3_unassigned_reject.svg",
+      "sha256": "9ee698508cf3982ee518b92818b2ba320f53440c592974d0e22caa5caa812060"
+    },
+    {
+      "hex": "0xB4",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_B4",
+      "visual_form": "Amber Hatched Reject Card (B4)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_b4_unassigned_reject.svg",
+      "sha256": "1d70acb1ef810f83e110560a63d0c211ae689f05edb80f8cb53fb1ae7065d34b"
+    },
+    {
+      "hex": "0xB5",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_B5",
+      "visual_form": "Amber Hatched Reject Card (B5)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_b5_unassigned_reject.svg",
+      "sha256": "e3738b8987e158266c8e0fb27d609fe590a60edbac824191093ea44ef7881dfd"
+    },
+    {
+      "hex": "0xB6",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_B6",
+      "visual_form": "Amber Hatched Reject Card (B6)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_b6_unassigned_reject.svg",
+      "sha256": "9368429809c1773f20ceb18a4c22d0ed0a0016d3bea8e7819bf40b9b061cc4e1"
+    },
+    {
+      "hex": "0xB7",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_B7",
+      "visual_form": "Amber Hatched Reject Card (B7)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_b7_unassigned_reject.svg",
+      "sha256": "eaac847799d222b7bf7c39c0497dd56e67762bb4e54183bede37b19fc16b5c49"
+    },
+    {
+      "hex": "0xB8",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_B8",
+      "visual_form": "Amber Hatched Reject Card (B8)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_b8_unassigned_reject.svg",
+      "sha256": "56adab9ef9a3b0e2bd9d145998528d15abe80b1fd1cfaf7baca1b6f333573465"
+    },
+    {
+      "hex": "0xB9",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_B9",
+      "visual_form": "Amber Hatched Reject Card (B9)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_b9_unassigned_reject.svg",
+      "sha256": "51d44b5869102de68d2e03809a0729aa7bcc224aac82ea2d497cf520bbe80216"
+    },
+    {
+      "hex": "0xBA",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_BA",
+      "visual_form": "Amber Hatched Reject Card (BA)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_ba_unassigned_reject.svg",
+      "sha256": "07fc5874066e3dd8786bc9287f2988bc37fb2f37c2ad67a1c1b37d7f45a106a0"
+    },
+    {
+      "hex": "0xBB",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_BB",
+      "visual_form": "Amber Hatched Reject Card (BB)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_bb_unassigned_reject.svg",
+      "sha256": "44260cc79706ed34ea1936332c12140ecf24cf163bbb6079ec4e80e9618bf60f"
+    },
+    {
+      "hex": "0xBC",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_BC",
+      "visual_form": "Amber Hatched Reject Card (BC)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_bc_unassigned_reject.svg",
+      "sha256": "b46f0cb3455870a071c6509381a03b6a9f9c6b41fcba61131f99a4b6df8b87d4"
+    },
+    {
+      "hex": "0xBD",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_BD",
+      "visual_form": "Amber Hatched Reject Card (BD)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_bd_unassigned_reject.svg",
+      "sha256": "6ee62c6baf15ff6fd651ac9c3ee7a6140cd1a3794ca45f4072d605edaced42d4"
+    },
+    {
+      "hex": "0xBE",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_BE",
+      "visual_form": "Amber Hatched Reject Card (BE)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_be_unassigned_reject.svg",
+      "sha256": "44710c5d25e2123f76254563f6b62b94c1241214cce3081d518f22abeaca2a11"
+    },
+    {
+      "hex": "0xBF",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_BF",
+      "visual_form": "Amber Hatched Reject Card (BF)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_bf_unassigned_reject.svg",
+      "sha256": "2ae7330aa19b4a5586333f2178b0084ad340c4b29bc7754582a6a384cf932dbd"
+    },
+    {
+      "hex": "0xC0",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_C0",
+      "visual_form": "Amber Hatched Reject Card (C0)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_c0_unassigned_reject.svg",
+      "sha256": "0594bbe8e0571c6c02be13919c116ad4c4efc818b7d232d9c1e4d4dbd2b66049"
+    },
+    {
+      "hex": "0xC1",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_C1",
+      "visual_form": "Amber Hatched Reject Card (C1)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_c1_unassigned_reject.svg",
+      "sha256": "5d8770f59dfadaf76b8eeafdafe69c254efa452484ccfe23381daa50acbf9516"
+    },
+    {
+      "hex": "0xC2",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_C2",
+      "visual_form": "Amber Hatched Reject Card (C2)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_c2_unassigned_reject.svg",
+      "sha256": "1d4b5bcd75effe584e84b0dc088003a113730c2a1dae66fbbb45c10602dbb28d"
+    },
+    {
+      "hex": "0xC3",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_C3",
+      "visual_form": "Amber Hatched Reject Card (C3)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_c3_unassigned_reject.svg",
+      "sha256": "8e65235943b11eaf7ffd86871315c2569acfa7c278314295bcd702c5d933c2c1"
+    },
+    {
+      "hex": "0xC4",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_C4",
+      "visual_form": "Amber Hatched Reject Card (C4)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_c4_unassigned_reject.svg",
+      "sha256": "99b042d674b8b1b8c15d802441edbac3189ccda4ed5c875c2f791b8dcdaa05f6"
+    },
+    {
+      "hex": "0xC5",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_C5",
+      "visual_form": "Amber Hatched Reject Card (C5)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_c5_unassigned_reject.svg",
+      "sha256": "5215f00d166896a05b56607d8ffd36d167aaa774014d1a4904a0555221010e6d"
+    },
+    {
+      "hex": "0xC6",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_C6",
+      "visual_form": "Amber Hatched Reject Card (C6)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_c6_unassigned_reject.svg",
+      "sha256": "9aab5b46b17f6b5d877c3c3453152eba740aa07bcb2cffcbd86f9445c5cc0aba"
+    },
+    {
+      "hex": "0xC7",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_C7",
+      "visual_form": "Amber Hatched Reject Card (C7)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_c7_unassigned_reject.svg",
+      "sha256": "21a80ed6c372eaff6c6d65e5da0ff533ac86406021532e027055ccb7dde9d0e4"
+    },
+    {
+      "hex": "0xC8",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_C8",
+      "visual_form": "Amber Hatched Reject Card (C8)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_c8_unassigned_reject.svg",
+      "sha256": "8be7b1a5a358dac65f53c85c12443f182bc567b6f1af931651640ca32668efe2"
+    },
+    {
+      "hex": "0xC9",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_C9",
+      "visual_form": "Amber Hatched Reject Card (C9)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_c9_unassigned_reject.svg",
+      "sha256": "0b9e24ed0e3cf7b23915be7d7659e241d698f22000c23a2bab7fe0f81735f9d4"
+    },
+    {
+      "hex": "0xCA",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_CA",
+      "visual_form": "Amber Hatched Reject Card (CA)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_ca_unassigned_reject.svg",
+      "sha256": "a09a43f4ab9be5d0e6ff2f4db12ef7ac18230958044d9d356404336999e3414b"
+    },
+    {
+      "hex": "0xCB",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_CB",
+      "visual_form": "Amber Hatched Reject Card (CB)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_cb_unassigned_reject.svg",
+      "sha256": "2be09e415660f63b4dcf5b026c39fc7cb7373c82883d94caa60ecf1cdf8aa840"
+    },
+    {
+      "hex": "0xCC",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_CC",
+      "visual_form": "Amber Hatched Reject Card (CC)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_cc_unassigned_reject.svg",
+      "sha256": "9d5f50618dfe5f6495fb5d0ae9589b0bd7184e435baa7edc6b0c77d3b82218ee"
+    },
+    {
+      "hex": "0xCD",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_CD",
+      "visual_form": "Amber Hatched Reject Card (CD)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_cd_unassigned_reject.svg",
+      "sha256": "28808defa17e7e0973eefea5d3cac43f4c516edd39c055556809c62635306995"
+    },
+    {
+      "hex": "0xCE",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_CE",
+      "visual_form": "Amber Hatched Reject Card (CE)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_ce_unassigned_reject.svg",
+      "sha256": "6a485961c93d3131972763952991d4f62c4c8d98fe348b4431b966cabe898971"
+    },
+    {
+      "hex": "0xCF",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_CF",
+      "visual_form": "Amber Hatched Reject Card (CF)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_cf_unassigned_reject.svg",
+      "sha256": "d5ebc066f46348bea9addb92a3180070be74743ef7e0a7bc9438f536c13a6e9e"
+    },
+    {
+      "hex": "0xD0",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_D0",
+      "visual_form": "Amber Hatched Reject Card (D0)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_d0_unassigned_reject.svg",
+      "sha256": "c30fc18cc56faa6a0bc801bbdcbe0cb847380acf04313b8fa3c3f582e348ced0"
+    },
+    {
+      "hex": "0xD1",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_D1",
+      "visual_form": "Amber Hatched Reject Card (D1)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_d1_unassigned_reject.svg",
+      "sha256": "5409c41f823a8f3c107c9d06cfced2a412955f56ec5fbca5608094ccf1d911e9"
+    },
+    {
+      "hex": "0xD2",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_D2",
+      "visual_form": "Amber Hatched Reject Card (D2)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_d2_unassigned_reject.svg",
+      "sha256": "d7644985c1d489e51596ac29e715b5eee0ba79cf4363d1b200390b8430f35f4f"
+    },
+    {
+      "hex": "0xD3",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_D3",
+      "visual_form": "Amber Hatched Reject Card (D3)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_d3_unassigned_reject.svg",
+      "sha256": "a518cf83658193e65059fe0ce16ba98c01b76efd867bd8cbdc7959dedcb0d9ef"
+    },
+    {
+      "hex": "0xD4",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_D4",
+      "visual_form": "Amber Hatched Reject Card (D4)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_d4_unassigned_reject.svg",
+      "sha256": "f728ea7a66dc338c8f8e645423bb9797d9f8b403b521d33796920b58214001c2"
+    },
+    {
+      "hex": "0xD5",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_D5",
+      "visual_form": "Amber Hatched Reject Card (D5)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_d5_unassigned_reject.svg",
+      "sha256": "caaea3bd761b33c04784df8139de3b384e4ed443e44ff66a92da2f4c4d90ca2a"
+    },
+    {
+      "hex": "0xD6",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_D6",
+      "visual_form": "Amber Hatched Reject Card (D6)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_d6_unassigned_reject.svg",
+      "sha256": "9883aa7c5f8e3a1397e277a4c46821c470351c10f874d04c483f904628206eae"
+    },
+    {
+      "hex": "0xD7",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_D7",
+      "visual_form": "Amber Hatched Reject Card (D7)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_d7_unassigned_reject.svg",
+      "sha256": "9cdc571319ab230ed46a7219538f39684eafe106dfe518f465b0528587fa3857"
+    },
+    {
+      "hex": "0xD8",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_D8",
+      "visual_form": "Amber Hatched Reject Card (D8)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_d8_unassigned_reject.svg",
+      "sha256": "3ba7b64d4d4039411dc23597d615c627a3c923ecf76d38e413f4e6d80c0cbfcd"
+    },
+    {
+      "hex": "0xD9",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_D9",
+      "visual_form": "Amber Hatched Reject Card (D9)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_d9_unassigned_reject.svg",
+      "sha256": "88f3c45c03b30e94e45980a3f33bd6e539c187bb58dca2d9044b2466f3cb2476"
+    },
+    {
+      "hex": "0xDA",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_DA",
+      "visual_form": "Amber Hatched Reject Card (DA)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_da_unassigned_reject.svg",
+      "sha256": "d5b16129a9c154bc1d8d765440362b0f54e83e7ac05cf147b39a56490f24b510"
+    },
+    {
+      "hex": "0xDB",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_DB",
+      "visual_form": "Amber Hatched Reject Card (DB)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_db_unassigned_reject.svg",
+      "sha256": "e3f9453fc1def0d4b75411cf84f46aa388fba7b7dfb1b9d0518d7c4400e50614"
+    },
+    {
+      "hex": "0xDC",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_DC",
+      "visual_form": "Amber Hatched Reject Card (DC)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_dc_unassigned_reject.svg",
+      "sha256": "0b3847ecf9ed0b02e74007b665e7f56e7f5e0d145d40777a2c00b4cca3cb2a21"
+    },
+    {
+      "hex": "0xDD",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_DD",
+      "visual_form": "Amber Hatched Reject Card (DD)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_dd_unassigned_reject.svg",
+      "sha256": "d0bf51d92f61f4013e43f89f2a093fc6cd9ffbd53136e4d45f5135e67dd12aa7"
+    },
+    {
+      "hex": "0xDE",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_DE",
+      "visual_form": "Amber Hatched Reject Card (DE)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_de_unassigned_reject.svg",
+      "sha256": "536916869d6d0e7c6f733541ba10327b9fd6354e1db7858d24208d6420a6b217"
+    },
+    {
+      "hex": "0xDF",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_DF",
+      "visual_form": "Amber Hatched Reject Card (DF)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_df_unassigned_reject.svg",
+      "sha256": "92cb677939fae8d354f3f1cea18b8e1f0a93786bedb28c410c4139fa789b511d"
+    },
+    {
+      "hex": "0xE0",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_E0",
+      "visual_form": "Amber Hatched Reject Card (E0)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_e0_unassigned_reject.svg",
+      "sha256": "7ea322fba1e20fa19f2ad45613ab3b3fa279f19c661ab18286ae5af376193dce"
+    },
+    {
+      "hex": "0xE1",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_E1",
+      "visual_form": "Amber Hatched Reject Card (E1)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_e1_unassigned_reject.svg",
+      "sha256": "ae9484bfda28a9e1dd2257bfc72a1af460bc4b4b9e38893b85763cfe7e444336"
+    },
+    {
+      "hex": "0xE2",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_E2",
+      "visual_form": "Amber Hatched Reject Card (E2)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_e2_unassigned_reject.svg",
+      "sha256": "184b1a8a5c4451ab2870345eb0ca70fe4df4b0458bb9925578d3afad5708a9cb"
+    },
+    {
+      "hex": "0xE3",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_E3",
+      "visual_form": "Amber Hatched Reject Card (E3)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_e3_unassigned_reject.svg",
+      "sha256": "bd4a3104d767d450a9dcb9f3456c5e6708216a5a0b6cc2bba489b09b8ca497c9"
+    },
+    {
+      "hex": "0xE4",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_E4",
+      "visual_form": "Amber Hatched Reject Card (E4)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_e4_unassigned_reject.svg",
+      "sha256": "1808aebc9a4f66be2c27605ce777c4b53ce67a207139aec33ffebe29bd99d519"
+    },
+    {
+      "hex": "0xE5",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_E5",
+      "visual_form": "Amber Hatched Reject Card (E5)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_e5_unassigned_reject.svg",
+      "sha256": "8246ce17b55f7f2417c402cf7a75bb7284b6b248740b74764179b12d41768ee8"
+    },
+    {
+      "hex": "0xE6",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_E6",
+      "visual_form": "Amber Hatched Reject Card (E6)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_e6_unassigned_reject.svg",
+      "sha256": "a0fdb374b2a5bd6603de7793c74d6d8f7c0ea0ac2794ff29f3e7fb520f9b9de6"
+    },
+    {
+      "hex": "0xE7",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_E7",
+      "visual_form": "Amber Hatched Reject Card (E7)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_e7_unassigned_reject.svg",
+      "sha256": "183863641c48214ba745db51c63b099cfc140ef7cacf8212dc8b248224089701"
+    },
+    {
+      "hex": "0xE8",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_E8",
+      "visual_form": "Amber Hatched Reject Card (E8)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_e8_unassigned_reject.svg",
+      "sha256": "7c6c02207935da508bc3cee530ea63c0aa795a364a5dd8ca66fbd136479ae5ea"
+    },
+    {
+      "hex": "0xE9",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_E9",
+      "visual_form": "Amber Hatched Reject Card (E9)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_e9_unassigned_reject.svg",
+      "sha256": "efc498cddc091e870dfc5a7361fb08c404e5134cd505ba20f660f71d51032fc2"
+    },
+    {
+      "hex": "0xEA",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_EA",
+      "visual_form": "Amber Hatched Reject Card (EA)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_ea_unassigned_reject.svg",
+      "sha256": "0d97b4c9b836b745752584a0a8beb29d40ae6890f39a0b3b9443f7bfdedda757"
+    },
+    {
+      "hex": "0xEB",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_EB",
+      "visual_form": "Amber Hatched Reject Card (EB)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_eb_unassigned_reject.svg",
+      "sha256": "b5591bf9011a62a5ed39fb6f39491980bbceab2a2ae839936d47bf1253f2d254"
+    },
+    {
+      "hex": "0xEC",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_EC",
+      "visual_form": "Amber Hatched Reject Card (EC)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_ec_unassigned_reject.svg",
+      "sha256": "12a42c77a314022f9a0e195c9e3e6c52cc2335558be96534925ad9aa48f44487"
+    },
+    {
+      "hex": "0xED",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_ED",
+      "visual_form": "Amber Hatched Reject Card (ED)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_ed_unassigned_reject.svg",
+      "sha256": "f756175f5b7508cf33ddfd8fe3561e7e5dfee3638268e4fea32ca34deebc2ba5"
+    },
+    {
+      "hex": "0xEE",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_EE",
+      "visual_form": "Amber Hatched Reject Card (EE)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_ee_unassigned_reject.svg",
+      "sha256": "f4f322b19a0f847cdf577f334fda0a6f753d1be368585411a7e78f16ef6bca31"
+    },
+    {
+      "hex": "0xEF",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_EF",
+      "visual_form": "Amber Hatched Reject Card (EF)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_ef_unassigned_reject.svg",
+      "sha256": "ad9a19c77a5b0bc3e8f76039f459b56a5b3b43c38e3782107a0bbde465d5632c"
+    },
+    {
+      "hex": "0xF0",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_F0",
+      "visual_form": "Amber Hatched Reject Card (F0)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_f0_unassigned_reject.svg",
+      "sha256": "4d946d9aa65914b67e70ef4767aa2505a046b814c584e3ce49116910e94085ac"
+    },
+    {
+      "hex": "0xF1",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_F1",
+      "visual_form": "Amber Hatched Reject Card (F1)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_f1_unassigned_reject.svg",
+      "sha256": "3fe2a190b511733f1779016d4ce5008f715f91e0dffd942d9e17ab5178e22ba4"
+    },
+    {
+      "hex": "0xF2",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_F2",
+      "visual_form": "Amber Hatched Reject Card (F2)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_f2_unassigned_reject.svg",
+      "sha256": "4b1d990987edd071094c535e02d6f5cd91ed5a72f0bdde99b39e221e52154d98"
+    },
+    {
+      "hex": "0xF3",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_F3",
+      "visual_form": "Amber Hatched Reject Card (F3)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_f3_unassigned_reject.svg",
+      "sha256": "4dbd66134f244b931026eef560bb04f410168d6a218c3a8e1c3b7eb2ddf224b4"
+    },
+    {
+      "hex": "0xF4",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_F4",
+      "visual_form": "Amber Hatched Reject Card (F4)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_f4_unassigned_reject.svg",
+      "sha256": "e9d5e787d69916735df23bcb138c7eb59dcd09a4369e7276dca38b8f66b2c5d5"
+    },
+    {
+      "hex": "0xF5",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_F5",
+      "visual_form": "Amber Hatched Reject Card (F5)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_f5_unassigned_reject.svg",
+      "sha256": "6d25bd7050e7c8f1ee2ac506ba8d6fb472e2320ac8d144e53cbf29d93bb1d4a7"
+    },
+    {
+      "hex": "0xF6",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_F6",
+      "visual_form": "Amber Hatched Reject Card (F6)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_f6_unassigned_reject.svg",
+      "sha256": "3278561fecfb022c114281348bade5e63c52357d82b8ce91e986c6ce41ce28e8"
+    },
+    {
+      "hex": "0xF7",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_F7",
+      "visual_form": "Amber Hatched Reject Card (F7)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_f7_unassigned_reject.svg",
+      "sha256": "754356391328a1cfedc6e88d4a756b5a7fb6a7cbd70b3862ddfc59e09a1cefcc"
+    },
+    {
+      "hex": "0xF8",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_F8",
+      "visual_form": "Amber Hatched Reject Card (F8)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_f8_unassigned_reject.svg",
+      "sha256": "687bde8ede9fe1ec2656e1cb072fbcba1dbdd51f1968b84a3574e0c465b8e7ea"
+    },
+    {
+      "hex": "0xF9",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_F9",
+      "visual_form": "Amber Hatched Reject Card (F9)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_f9_unassigned_reject.svg",
+      "sha256": "098555c1fd69a75c54f40698afb060c284b90cefc5986c9ee87ff8fb352691a3"
+    },
+    {
+      "hex": "0xFA",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_FA",
+      "visual_form": "Amber Hatched Reject Card (FA)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_fa_unassigned_reject.svg",
+      "sha256": "8219265b1904713be5a88a21d11de03b53c153e0a750408a9f1cddf5a3a77d1c"
+    },
+    {
+      "hex": "0xFB",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_FB",
+      "visual_form": "Amber Hatched Reject Card (FB)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_fb_unassigned_reject.svg",
+      "sha256": "c34d1fd52d477c0170e8c0393e38a71863d8750568dcf809d3e32c023f25732b"
+    },
+    {
+      "hex": "0xFC",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_FC",
+      "visual_form": "Amber Hatched Reject Card (FC)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_fc_unassigned_reject.svg",
+      "sha256": "a13ee635522aa86e8b965207a7ab98fbd8721ac39cacd2670823095ee7a3ad0b"
+    },
+    {
+      "hex": "0xFD",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_FD",
+      "visual_form": "Amber Hatched Reject Card (FD)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_fd_unassigned_reject.svg",
+      "sha256": "b5647e5a8ac97264d5879396ad0a0299ed1279b2f01c9d81949286e743a324d3"
+    },
+    {
+      "hex": "0xFE",
+      "partition": "CONTROL_SYMBOL_POOL_RESERVED",
+      "label": "UNASSIGNED_REJECT_FE",
+      "visual_form": "Amber Hatched Reject Card (FE)",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/unassigned_pool/byte_fe_unassigned_reject.svg",
+      "sha256": "4fcf39f0c45a793e1de07f664c6344b8e0f9cd68a426700125b6bae4fa3a0f10"
+    },
+    {
+      "hex": "0xFF",
+      "partition": "PERMANENTLY_BANNED_WIRE_BYTE",
+      "label": "BANNED_STUCK_HIGH_ONES",
+      "visual_form": "Solid All-Ones Box",
+      "rendering_mode": "VECTOR_SVG_REPLACEMENT_ICON",
+      "svg_path": "svg/banned/byte_ff_banned_stuck_high_ones.svg",
+      "sha256": "9e12d5794bd8159b916bb2f6112da541a9ebfbe7ee5cbb809d0031daed3922ab"
+    }
+  ]
+}
