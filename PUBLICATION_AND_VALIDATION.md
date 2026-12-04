@@ -44,3 +44,11 @@ The operator approved publication under `mars-arx/Barrier-Wall` and selected MIT
 Before these publication-only edits, all 198 original manifest entries matched the supplied archive; there were no unlisted payload files. A bounded screen for email addresses, private user/storage locators, and credential patterns returned no matches. Markdown relative-file links resolved. These finite checks do not establish complete anonymization or source authenticity.
 
 The implementation, architecture specifications, formal model, and harnesses were preserved. The runtime results in section 2 remain the original bundle's reported packaging results; they were not rerun during this publication preparation. The manifest is regenerated for the final publication tree.
+
+---
+
+## 5. Code License Revision — December 4, 2026
+
+Following explicit operator approval, the current code and formal-model license was changed from MIT-0 to Apache-2.0. The existing file coverage was preserved. Documentation and icons retain CC0-1.0, and LICENSE-DOCS is unchanged. The root LICENSE, README licensing information, and LICENSE_SELECTION.md were updated, and MANIFEST.sha256 was regenerated and verified.
+
+This publication-metadata revision does not change implementation, architecture, formal-model, harness, or sample-evidence bytes and does not add runtime verification claims. The original publication history in section 4 is retained as a record of the initial MIT-0 selection.

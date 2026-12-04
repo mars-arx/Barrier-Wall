@@ -34,7 +34,7 @@ Rather than a traditional perimeter-defense "fortress" (hard outer wall, implici
 | :--- | :--- |
 | `PUBLIC_DISCLOSURE.md` | Formal Defensive Prior-Art Disclosure Statement enumerating all architectural, protocol, and verification disclosures placed into public prior art on December 4, 2026. |
 | `PUBLICATION_AND_VALIDATION.md` | Epistemic verification boundary, privacy/anonymization screen results, human vs. AI contribution roles, and explicit limits of what is and is not established. |
-| `LICENSE_SELECTION.md` | Selected MIT-0 and CC0-1.0 terms and their file coverage. |
+| `LICENSE_SELECTION.md` | Selected Apache-2.0 and CC0-1.0 terms and their file coverage. |
 | `SECURITY.md` | Scope notice and vulnerability reporting posture for a simulation-first reference repository. |
 | `CITATION.cff` | Standard GitHub citation metadata for timestamped prior-art reference. |
 | `docs/` | Standalone sanitized architecture specifications (`00_MASTER_DESIGN_CHARTER.md` through `04_PROJECT_PROFILE_BINDING.md`). |
@@ -96,4 +96,4 @@ This repository publishes an open technical specification, formal `TLA+` state-m
 
 ## License
 
-Code and formal models use **MIT-0**. Documentation and icons use **CC0-1.0**. See [LICENSE](LICENSE), [LICENSE-DOCS](LICENSE-DOCS), and [the file-coverage record](LICENSE_SELECTION.md).
+Code and formal models use **Apache-2.0**. Documentation and icons use **CC0-1.0**. See [LICENSE](LICENSE), [LICENSE-DOCS](LICENSE-DOCS), and [the file-coverage record](LICENSE_SELECTION.md).
